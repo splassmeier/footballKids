@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T18:58:23.941Z",
+  "fetchedAt": "2026-12-15T19:29:42.130Z",
   "tables": {
     "2026-27__Landesliga": {
       "rows": [
@@ -209,7 +209,8 @@
       "fetchedAt": "2026-12-14T22:03:23.310Z",
       "seasonId": "2025-26",
       "competition": "Kreisliga",
-      "staffelId": "02TPI1B70G000004VS5489BUVSPHI8RP-G"
+      "staffelId": "02TPI1B70G000004VS5489BUVSPHI8RP-G",
+      "half": "herbst"
     },
     "2025-26__Bezirksliga": {
       "rows": [
@@ -290,7 +291,8 @@
       "fetchedAt": "2026-12-14T22:03:23.365Z",
       "seasonId": "2025-26",
       "competition": "Bezirksliga",
-      "staffelId": "02VBDVEIR8000004VS5489BUVVS4GHTL-G"
+      "staffelId": "02VBDVEIR8000004VS5489BUVVS4GHTL-G",
+      "half": "fruehjahr"
     },
     "2024-25__Kreisliga": {
       "rows": [
@@ -377,46 +379,84 @@
       "rows": [
         {
           "rank": 1,
-          "team": "JSG Meyenburg/​Asch. I (U12)",
-          "played": 2,
-          "wins": 1,
-          "draws": 0,
-          "losses": 1,
-          "gf": 14,
-          "ga": 5,
-          "diff": 9,
-          "points": 9
+          "team": "JSG Meyenburg/Asch. I (U12)",
+          "played": 5,
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "gf": 28,
+          "ga": 7,
+          "diff": 21,
+          "points": 13
         },
         {
           "rank": 2,
           "team": "TSV St. Jürgen (U12)",
-          "played": 2,
-          "wins": 2,
+          "played": 5,
+          "wins": 4,
           "draws": 0,
-          "losses": 0,
-          "gf": 13,
+          "losses": 1,
+          "gf": 28,
           "ga": 9,
-          "diff": 4,
-          "points": 9
+          "diff": 19,
+          "points": 12
         },
         {
           "rank": 3,
           "team": "SV Lilienthal-Falk. I (U12)",
-          "played": 2,
-          "wins": 0,
+          "played": 5,
+          "wins": 3,
           "draws": 0,
           "losses": 2,
-          "gf": 4,
-          "ga": 17,
-          "diff": -13,
-          "points": 0
+          "gf": 12,
+          "ga": 11,
+          "diff": 1,
+          "points": 9
+        },
+        {
+          "rank": 4,
+          "team": "TuSG Ritterhude (U12)",
+          "played": 5,
+          "wins": 1,
+          "draws": 1,
+          "losses": 3,
+          "gf": 9,
+          "ga": 14,
+          "diff": -5,
+          "points": 4
+        },
+        {
+          "rank": 5,
+          "team": "SV K. Pennigbüttel (U12)",
+          "played": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "gf": 5,
+          "ga": 16,
+          "diff": -11,
+          "points": 3
+        },
+        {
+          "rank": 6,
+          "team": "TSV Dannenberg (U12)",
+          "played": 5,
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "gf": 8,
+          "ga": 33,
+          "diff": -25,
+          "points": 3
         }
       ],
-      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02PDFQEUHK000004VS5489B4VU56U9AA-G",
-      "fetchedAt": "2026-12-14T22:03:23.477Z",
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02OQGISL9G000004VS5489B4VTOVKPLD-G",
+      "fetchedAt": "2026-12-15T19:23:07.117Z",
       "seasonId": "2023-24",
       "competition": "Kreisliga",
-      "staffelId": "02PDFQEUHK000004VS5489B4VU56U9AA-G"
+      "staffelId": "02OQGISL9G000004VS5489B4VTOVKPLD-G",
+      "label": "Frühjahrsmeisterschaft 2024",
+      "half": "fruehjahr"
     },
     "2021-22__Kreisliga": {
       "rows": [
@@ -522,7 +562,8 @@
       "seasonId": "2021-22",
       "competition": "Kreisliga",
       "staffelId": "02HLEM473S000004VS5489B3VSH8BM2L-G",
-      "label": "Frühjahr 2022"
+      "label": "Frühjahr 2022",
+      "half": "fruehjahr"
     },
     "2021-22__Kreisliga__herbst": {
       "rows": [
@@ -580,89 +621,8 @@
       "seasonId": "2021-22",
       "competition": "Kreisliga",
       "staffelId": "02FBAJPA3K000004VS5489B4VSG06PAH-G",
-      "label": "Herbst 2021"
-    },
-    "2022-23__Kreisliga": {
-      "rows": [
-        {
-          "rank": 1,
-          "team": "SV Pennigbüttel (U11)",
-          "played": 5,
-          "wins": 3,
-          "draws": 2,
-          "losses": 0,
-          "gf": 18,
-          "ga": 10,
-          "diff": 8,
-          "points": 11
-        },
-        {
-          "rank": 2,
-          "team": "TSV Dannenberg (U11)",
-          "played": 5,
-          "wins": 3,
-          "draws": 1,
-          "losses": 1,
-          "gf": 12,
-          "ga": 10,
-          "diff": 2,
-          "points": 10
-        },
-        {
-          "rank": 3,
-          "team": "SV Lilienthal-Falk. I (U11)",
-          "played": 5,
-          "wins": 2,
-          "draws": 1,
-          "losses": 2,
-          "gf": 8,
-          "ga": 7,
-          "diff": 1,
-          "points": 7
-        },
-        {
-          "rank": 4,
-          "team": "TSV St. Jürgen (U11)",
-          "played": 5,
-          "wins": 1,
-          "draws": 2,
-          "losses": 2,
-          "gf": 13,
-          "ga": 14,
-          "diff": -1,
-          "points": 5
-        },
-        {
-          "rank": 5,
-          "team": "VSK Osterholz-Sch. I (U11)",
-          "played": 5,
-          "wins": 1,
-          "draws": 2,
-          "losses": 2,
-          "gf": 10,
-          "ga": 16,
-          "diff": -6,
-          "points": 5
-        },
-        {
-          "rank": 6,
-          "team": "TuSG Ritterhude I (U11)",
-          "played": 5,
-          "wins": 0,
-          "draws": 2,
-          "losses": 3,
-          "gf": 6,
-          "ga": 10,
-          "diff": -4,
-          "points": 2
-        }
-      ],
-      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02L7KEQIJO000004VS5489B4VUJFN7NU-G",
-      "fetchedAt": "2026-12-15T18:58:23.941Z",
-      "seasonId": "2022-23",
-      "competition": "Kreisliga",
-      "staffelId": "02L7KEQIJO000004VS5489B4VUJFN7NU-G",
-      "label": "Frühjahr 2023"
+      "label": "Herbst 2021",
+      "half": "herbst"
     },
     "2022-23__Kreisliga__herbst": {
       "rows": [
@@ -744,7 +704,362 @@
       "seasonId": "2022-23",
       "competition": "Kreisliga",
       "staffelId": "02J22NBRC4000004VS5489B3VVJBNKII-G",
-      "label": "Herbst 2022"
+      "label": "Herbst 2022",
+      "half": "herbst"
+    },
+    "2022-23__Kreisliga": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "SV Pennigbüttel (U11)",
+          "played": 5,
+          "wins": 3,
+          "draws": 2,
+          "losses": 0,
+          "gf": 18,
+          "ga": 10,
+          "diff": 8,
+          "points": 11
+        },
+        {
+          "rank": 2,
+          "team": "TSV Dannenberg (U11)",
+          "played": 5,
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "gf": 12,
+          "ga": 10,
+          "diff": 2,
+          "points": 10
+        },
+        {
+          "rank": 3,
+          "team": "SV Lilienthal-Falk. I (U11)",
+          "played": 5,
+          "wins": 2,
+          "draws": 1,
+          "losses": 2,
+          "gf": 8,
+          "ga": 7,
+          "diff": 1,
+          "points": 7
+        },
+        {
+          "rank": 4,
+          "team": "TSV St. Jürgen (U11)",
+          "played": 5,
+          "wins": 1,
+          "draws": 2,
+          "losses": 2,
+          "gf": 13,
+          "ga": 14,
+          "diff": -1,
+          "points": 5
+        },
+        {
+          "rank": 5,
+          "team": "VSK Osterholz-Sch. I (U11)",
+          "played": 5,
+          "wins": 1,
+          "draws": 2,
+          "losses": 2,
+          "gf": 10,
+          "ga": 16,
+          "diff": -6,
+          "points": 5
+        },
+        {
+          "rank": 6,
+          "team": "TuSG Ritterhude I (U11)",
+          "played": 5,
+          "wins": 0,
+          "draws": 2,
+          "losses": 3,
+          "gf": 6,
+          "ga": 10,
+          "diff": -4,
+          "points": 2
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02L7KEQIJO000004VS5489B4VUJFN7NU-G",
+      "fetchedAt": "2026-12-15T19:20:36.291Z",
+      "seasonId": "2022-23",
+      "competition": "Kreisliga",
+      "staffelId": "02L7KEQIJO000004VS5489B4VUJFN7NU-G",
+      "label": "Frühjahr 2023",
+      "half": "fruehjahr"
+    },
+    "2023-24__Kreisliga__herbst": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "TSV St. Jürgen",
+          "played": 10,
+          "wins": 8,
+          "draws": 1,
+          "losses": 1,
+          "gf": 68,
+          "ga": 14,
+          "diff": 54,
+          "points": 25
+        },
+        {
+          "rank": 2,
+          "team": "SV Lilienthal-Falk. I",
+          "played": 10,
+          "wins": 7,
+          "draws": 2,
+          "losses": 1,
+          "gf": 40,
+          "ga": 12,
+          "diff": 28,
+          "points": 23
+        },
+        {
+          "rank": 3,
+          "team": "SV K. Pennigbüttel",
+          "played": 10,
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "gf": 51,
+          "ga": 26,
+          "diff": 25,
+          "points": 21
+        },
+        {
+          "rank": 4,
+          "team": "TSV Dannenberg",
+          "played": 10,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "gf": 16,
+          "ga": 26,
+          "diff": -10,
+          "points": 10
+        },
+        {
+          "rank": 5,
+          "team": "VSK Osterholz-Sch. I",
+          "played": 10,
+          "wins": 2,
+          "draws": 0,
+          "losses": 8,
+          "gf": 20,
+          "ga": 49,
+          "diff": -29,
+          "points": 6
+        },
+        {
+          "rank": 6,
+          "team": "TSG Wörpedorf",
+          "played": 10,
+          "wins": 0,
+          "draws": 0,
+          "losses": 10,
+          "gf": 10,
+          "ga": 78,
+          "diff": -68,
+          "points": 0
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02MHF0BMLG000004VS5489B4VTIF1KGH-G",
+      "fetchedAt": "2026-12-15T19:23:07.117Z",
+      "seasonId": "2023-24",
+      "competition": "Kreisliga",
+      "staffelId": "02MHF0BMLG000004VS5489B4VTIF1KGH-G",
+      "label": "Herbstmeisterschaft 2023",
+      "half": "herbst"
+    },
+    "2021-22__Kreisliga__aufstieg": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "TSV St. Jürgen I (U10)",
+          "played": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "gf": 18,
+          "ga": 14,
+          "diff": 4,
+          "points": 9
+        },
+        {
+          "rank": 2,
+          "team": "JSG Meyenburg/Asch. I (U10)",
+          "played": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1,
+          "gf": 11,
+          "ga": 12,
+          "diff": -1,
+          "points": 6
+        },
+        {
+          "rank": 3,
+          "team": "SV Pennigbüttel (U10)",
+          "played": 2,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2,
+          "gf": 12,
+          "ga": 15,
+          "diff": -3,
+          "points": 3
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02IBK0F708000004VS5489B3VS27R2HJ-G",
+      "fetchedAt": "2026-12-15T19:29:42.130Z",
+      "seasonId": "2021-22",
+      "competition": "Kreisliga",
+      "staffelId": "02IBK0F708000004VS5489B3VS27R2HJ-G",
+      "label": "Aufstiegsrunde 2022",
+      "half": "fruehjahr"
+    },
+    "2022-23__Kreisliga__aufstieg": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "SV Lilienthal-Falk. I (U11)",
+          "played": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1,
+          "gf": 18,
+          "ga": 13,
+          "diff": 5,
+          "points": 9
+        },
+        {
+          "rank": 2,
+          "team": "SV Pennigbüttel (U11)",
+          "played": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "gf": 17,
+          "ga": 18,
+          "diff": -1,
+          "points": 4
+        },
+        {
+          "rank": 3,
+          "team": "TSV St. Jürgen (U11)",
+          "played": 2,
+          "wins": 0,
+          "draws": 1,
+          "losses": 1,
+          "gf": 13,
+          "ga": 17,
+          "diff": -4,
+          "points": 4
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02JM44L2U4000004VS5489B4VVSHDKQA-G",
+      "fetchedAt": "2026-12-15T19:29:42.130Z",
+      "seasonId": "2022-23",
+      "competition": "Kreisliga",
+      "staffelId": "02JM44L2U4000004VS5489B4VVSHDKQA-G",
+      "label": "Aufstiegsrunde 2022",
+      "half": "herbst"
+    },
+    "2022-23__Kreisliga__abstieg": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "TSV St. Jürgen (U11)",
+          "played": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "gf": 13,
+          "ga": 7,
+          "diff": 6,
+          "points": 8
+        },
+        {
+          "rank": 2,
+          "team": "VSK Osterholz-Sch. I (U11)",
+          "played": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "gf": 14,
+          "ga": 9,
+          "diff": 5,
+          "points": 6
+        },
+        {
+          "rank": 3,
+          "team": "TuSG Ritterhude I (U11)",
+          "played": 2,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2,
+          "gf": 6,
+          "ga": 17,
+          "diff": -11,
+          "points": 1
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02LTRP799O000003VS5489B4VUAB0UC4-G",
+      "fetchedAt": "2026-12-15T19:29:42.130Z",
+      "seasonId": "2022-23",
+      "competition": "Kreisliga",
+      "staffelId": "02LTRP799O000003VS5489B4VUAB0UC4-G",
+      "label": "Abstiegsrunde 2023",
+      "half": "fruehjahr"
+    },
+    "2023-24__Kreisliga__aufstieg": {
+      "rows": [
+        {
+          "rank": 1,
+          "team": "JSG Meyenburg/Asch. I (U12)",
+          "played": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1,
+          "gf": 14,
+          "ga": 5,
+          "diff": 9,
+          "points": 9
+        },
+        {
+          "rank": 2,
+          "team": "TSV St. Jürgen (U12)",
+          "played": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "gf": 13,
+          "ga": 9,
+          "diff": 4,
+          "points": 9
+        },
+        {
+          "rank": 3,
+          "team": "SV Lilienthal-Falk. I (U12)",
+          "played": 2,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2,
+          "gf": 4,
+          "ga": 17,
+          "diff": -13,
+          "points": 0
+        }
+      ],
+      "sourceUrl": "https://www.fussball.de/ajax.actual.table/-/staffel/02PDFQEUHK000004VS5489B4VU56U9AA-G",
+      "fetchedAt": "2026-12-15T19:29:42.130Z",
+      "seasonId": "2023-24",
+      "competition": "Kreisliga",
+      "staffelId": "02PDFQEUHK000004VS5489B4VU56U9AA-G",
+      "label": "Aufstiegsrunde 2024",
+      "half": "fruehjahr"
     }
   }
 }

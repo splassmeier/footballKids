@@ -7272,6 +7272,16 @@ export const seasons = [
     "leagueTables": [
       {
         "competition": "Kreisliga",
+        "staffelId": "02MHF0BMLG000004VS5489B4VTIF1KGH-G",
+        "teamId": "01HFCLQPSS000000VV0AG811VTCV2DMO"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02OQGISL9G000004VS5489B4VTOVKPLD-G",
+        "teamId": "01HFCLQPSS000000VV0AG811VTCV2DMO"
+      },
+      {
+        "competition": "Kreisliga",
         "staffelId": "02PDFQEUHK000004VS5489B4VU56U9AA-G",
         "teamId": "01HFCLQPSS000000VV0AG811VTCV2DMO"
       }
@@ -7284,8 +7294,8 @@ export const seasons = [
     "age": "U11",
     "title": "Kreisliga Osterholz",
     "league": "Kreisliga Osterholz · U11-Junioren",
-    "note": "Staffelsieger in der Kreisliga-Rückrunde unten — und Sieger des Sparkassen Fußball-Cups (Kreis Osterholz).",
-    "achievement": "Staffelsieger Kreisliga-Rückrunde · Sparkassen-Cup-Sieger",
+    "note": "In der Rückrunde ging es für die U11 nur gegen den Abstieg — dazu der Sieg im Sparkassen Fußball-Cup (Kreis Osterholz).",
+    "achievement": "Sparkassen-Cup-Sieger",
     "matches": [
       {
         "id": "u11-kl-1",
@@ -7577,12 +7587,22 @@ export const seasons = [
     "leagueTables": [
       {
         "competition": "Kreisliga",
-        "staffelId": "02J22NBRC4000004VS5489B3VVJBNKII-G",
+        "staffelId": "02J22NBRC4000004VS5489B4VVJBNKII-G",
         "teamId": "0206A2IFPS000000VS548984VV30KF68"
       },
       {
         "competition": "Kreisliga",
         "staffelId": "02L7KEQIJO000004VS5489B4VUJFN7NU-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02JM44L2U4000004VS5489B4VVSHDKQA-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02LTRP799O000003VS5489B4VUAB0UC4-G",
         "teamId": "0206A2IFPS000000VS548984VV30KF68"
       }
     ]
@@ -7919,6 +7939,11 @@ export const seasons = [
       {
         "competition": "Kreisliga",
         "staffelId": "02HLEM473S000004VS5489B3VSH8BM2L-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02IBK0F708000004VS5489B3VS27R2HJ-G",
         "teamId": "0206A2IFPS000000VS548984VV30KF68"
       }
     ]

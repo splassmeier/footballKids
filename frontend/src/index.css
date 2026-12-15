@@ -428,6 +428,10 @@ button {
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
+.collapsible-section.endtabelle-section {
+  margin-top: 40px;
+  margin-bottom: 32px;
+}
 
 .collapsible-heading {
   margin: 0;
@@ -1761,7 +1765,7 @@ button {
 .standings-table td.neg { color: #b83d3d; font-weight: 700; }
 .standings.is-compact .standings-table { font-size: 0.78rem; min-width: 420px; }
 .standings-comp { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue-700); margin: 0 0 8px; }
-.standings-wrap + .standings-wrap { margin-top: 18px; }
+.standings-wrap + .standings-wrap { margin-top: 28px; }
 .standings-block { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
 .standings-block > h3 { display:flex; align-items:center; gap:8px; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue-900); margin: 0 0 14px; }
 
@@ -1867,6 +1871,7 @@ button.opponent-match.result-loss:hover { border-left-color: var(--loss); }
 .filter-select:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
 .match-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 18px; }
 .statistik-subtabs { margin-bottom: 22px; }
+.halbrunden-tabs { margin-bottom: 12px; }
 .goal-kpis { margin-bottom: 16px; }
 .goal-charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 .goal-chart-card { margin-bottom: 16px; }

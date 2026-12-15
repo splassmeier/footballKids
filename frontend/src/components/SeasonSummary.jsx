@@ -1,29 +1,7 @@
 import { useState } from 'react'
 import { Award, BarChart3, ChevronDown, Flame, Goal, Shield, TrendingUp, Trophy } from 'lucide-react'
-import { canonicalOpponent, computeForm, computeSeasonStats, computeStats, isPlayed, resultLabel } from '../utils.js'
-import StandingsTable from './StandingsTable.jsx'
-import OpponentMatchesModal from './OpponentMatchesModal.jsx'
+import { computeForm, computeSeasonStats, computeStats, resultLabel } from '../utils.js'
 import PlayerAvatar from './PlayerAvatar.jsx'
-
-function teamTokens(name) {
-  return String(name || '')
-    .toLowerCase()
-    .replace(/[\u200b-\u200f\ufeff]/g, '')
-    .split(/[^a-zäöüß0-9]+/)
-    .filter(Boolean)
-    .filter((token) => token.length > 1 && !/^u\d+$/.test(token) && token !== '9er' && token !== 'zg')
-    .sort()
-}
-
-// Table rows often use abbreviated names from fussball.de (e.g. "SV Lilienthal-Falk. (U15)",
-// "JSG Meyenburg/Asch. I (U13)") and occasionally a different word order
-// ("JSG Axstedt/Born./Wall."). Compare sorted tokens, allowing abbreviations.
-function teamMatchesOpponent(team, opponent) {
-  const a = teamTokens(team)
-  const b = teamTokens(opponent)
-  if (!a.length || a.length !== b.length) return false
-  return a.every((token, index) => token === b[index] || token.startsWith(b[index]) || b[index].startsWith(token))
-}
 
 function Stat({ value, label, tone }) {
   return (
@@ -34,9 +12,9 @@ function Stat({ value, label, tone }) {
   )
 }
 
-function CollapsibleSection({ id, title, icon, open, onToggle, children }) {
+export function CollapsibleSection({ id, title, icon, open, onToggle, children, className = '' }) {
   return (
-    <section className={`collapsible-section ${open ? 'is-open' : 'is-closed'}`}>
+    <section className={`collapsible-section ${className} ${open ? 'is-open' : 'is-closed'}`.trim()}>
       <h3 className="collapsible-heading">
         <button
           type="button"
@@ -59,48 +37,9 @@ function CollapsibleSection({ id, title, icon, open, onToggle, children }) {
   )
 }
 
-export default function SeasonSummary({ season, tables = {}, onOpenMatch }) {
-  const [statsOpen, setStatsOpen] = useState(false)
-  const [tableOpen, setTableOpen] = useState(false)
-  const [tableOpponent, setTableOpponent] = useState(null)
-
-  const leagueMatches = season.matches.filter((match) => match.competitionType === 'liga')
-  const summaryMatches = leagueMatches.length > 0 ? leagueMatches : season.matches
-  const stats = computeStats(summaryMatches)
-  const form = computeForm(summaryMatches)
-  const hasMatches = summaryMatches.length > 0
-
-  const extra = computeSeasonStats(season)
-  const leagueComps = [...new Set(season.matches.filter((m) => m.competitionType === 'liga' && m.gf != null).map((m) => m.competition))]
-  const availableTables = leagueComps
-    .flatMap((comp) => {
-      const prefix = `${season.id}__${comp}`
-      return Object.entries(tables)
-        .filter(([key]) => key === prefix || key.startsWith(`${prefix}__`))
-        .sort(([a], [b]) => (a === prefix ? -1 : b === prefix ? 1 : a.localeCompare(b)))
-        .map(([, table]) => ({ comp, table }))
-    })
-    .filter((x) => x.table?.rows?.length)
-
-  const matchesForTeam = (team, comp) =>
-    season.matches
-      .filter((m) => isPlayed(m) && m.competition === comp && teamMatchesOpponent(team, canonicalOpponent(m.opponent)))
-      .map((m) => ({ ...m, seasonId: season.id, seasonLabel: season.label, seasonAge: season.age }))
-
-  const tableOpponentMatches = tableOpponent ? matchesForTeam(tableOpponent.team, tableOpponent.comp) : []
-  const tableOpponentStats = computeStats(tableOpponentMatches)
-  const tableOpponentRow = {
-    played: tableOpponentStats.played,
-    wins: tableOpponentStats.wins,
-    draws: tableOpponentStats.draws,
-    losses: tableOpponentStats.losses,
-    gf: tableOpponentStats.goalsFor,
-    ga: tableOpponentStats.goalsAgainst,
-    points: tableOpponentStats.wins * 3 + tableOpponentStats.draws,
-  }
-
+export function SeasonHeading({ season }) {
   return (
-    <div className="season-summary">
+    <>
       <div className="season-heading">
         <div>
           <span className="section-kicker">{season.age} · {season.label}</span>
@@ -116,7 +55,23 @@ export default function SeasonSummary({ season, tables = {}, onOpenMatch }) {
       </div>
 
       <p className="season-note">{season.note}</p>
+    </>
+  )
+}
 
+export default function SeasonSummary({ season }) {
+  const [statsOpen, setStatsOpen] = useState(false)
+
+  const leagueMatches = season.matches.filter((match) => match.competitionType === 'liga')
+  const summaryMatches = leagueMatches.length > 0 ? leagueMatches : season.matches
+  const stats = computeStats(summaryMatches)
+  const form = computeForm(summaryMatches)
+  const hasMatches = summaryMatches.length > 0
+
+  const extra = computeSeasonStats(season)
+
+  return (
+    <div className="season-summary">
       {hasMatches ? (
         <>
           <CollapsibleSection
@@ -217,55 +172,12 @@ export default function SeasonSummary({ season, tables = {}, onOpenMatch }) {
               </div>
             </div>
           </CollapsibleSection>
-
-          {availableTables.length > 0 && (
-            <CollapsibleSection
-              id={`endtabelle-${season.id}`}
-              title={availableTables.length === 1 ? `Endtabelle · ${availableTables[0].comp}` : 'Endtabelle'}
-              icon={<Trophy size={16} />}
-              open={tableOpen}
-              onToggle={() => setTableOpen((value) => !value)}
-            >
-              {availableTables.map(({ comp, table }) => (
-                <div key={table.sourceUrl || comp} className="standings-wrap">
-                  {availableTables.length > 1 && <div className="standings-comp">{table.label || comp}</div>}
-                  <StandingsTable
-                    rows={table.rows}
-                    isLinkable={(team) => matchesForTeam(team, comp).length > 0}
-                    onTeamOpen={(team) => setTableOpponent({ team, comp })}
-                  />
-                  <p className="table-source">
-                    Quelle: <a href={table.sourceUrl} target="_blank" rel="noreferrer">fussball.de</a>
-                    {table.fetchedAt && <> · Stand {new Date(table.fetchedAt).toLocaleDateString('de-DE')}</>}
-                  </p>
-                  <p className="table-source">Ein Team anklicken, um alle Spiele gegen ihn zu sehen.</p>
-                </div>
-              ))}
-            </CollapsibleSection>
-          )}
         </>
       ) : (
         <div className="archive-note">
           Die Einzelergebnisse dieser Saison sind im Archiv nicht vollständig
           dokumentiert – der Titel bleibt aber in Erinnerung.
         </div>
-      )}
-
-      {tableOpponent && tableOpponentMatches.length > 0 && (
-        <OpponentMatchesModal
-          opponent={tableOpponentMatches[0].opponent}
-          row={tableOpponentRow}
-          matches={tableOpponentMatches}
-          onClose={() => setTableOpponent(null)}
-          onOpenMatch={
-            onOpenMatch
-              ? (match) => {
-                  setTableOpponent(null)
-                  onOpenMatch(match)
-                }
-              : undefined
-          }
-        />
       )}
     </div>
   )

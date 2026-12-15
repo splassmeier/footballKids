@@ -1,8 +1,28 @@
 import { useMemo, useState } from 'react'
-import { CalendarX2 } from 'lucide-react'
+import { CalendarX2, Trophy } from 'lucide-react'
 import MatchCard from './MatchCard.jsx'
 import ScorerStats from './ScorerStats.jsx'
-import { computeScorerStats } from '../utils.js'
+import StandingsTable from './StandingsTable.jsx'
+import OpponentMatchesModal from './OpponentMatchesModal.jsx'
+import { CollapsibleSection } from './SeasonSummary.jsx'
+import { canonicalOpponent, computeScorerStats, computeStats, isPlayed } from '../utils.js'
+
+function teamTokens(name) {
+  return String(name || '')
+    .toLowerCase()
+    .replace(/[\u200b-\u200f\ufeff]/g, '')
+    .split(/[^a-zäöüß0-9]+/)
+    .filter(Boolean)
+    .filter((token) => token.length > 1 && !/^u\d+$/.test(token) && token !== '9er' && token !== 'zg')
+    .sort()
+}
+
+function teamMatchesOpponent(team, opponent) {
+  const a = teamTokens(team)
+  const b = teamTokens(opponent)
+  if (!a.length || a.length !== b.length) return false
+  return a.every((token, index) => token === b[index] || token.startsWith(b[index]) || b[index].startsWith(token))
+}
 
 function tabMeta(match) {
   switch (match.competitionType) {
@@ -21,11 +41,29 @@ function tabMeta(match) {
   }
 }
 
-export default function MatchList({ season, onOpen }) {
+export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herbst', onHalfChange }) {
   const [activeTab, setActiveTab] = useState('all')
   const [hallenTeam, setHallenTeam] = useState('all')
+  const [tableOpen, setTableOpen] = useState(false)
+  const [tableOpponent, setTableOpponent] = useState(null)
 
-  const hallenMatches = season.matches.filter((match) => match.competitionType === 'halle')
+  const halfCutoff = `${parseInt(season.id.slice(0, 4), 10) + 1}-01-01`
+  const halfMatches = useMemo(
+    () =>
+      season.matches.filter((match) =>
+        halfTab === 'herbst' ? match.date < halfCutoff : match.date >= halfCutoff,
+      ),
+    [season, halfTab, halfCutoff],
+  )
+  const halfCounts = useMemo(
+    () => ({
+      herbst: season.matches.filter((m) => m.date < halfCutoff).length,
+      fruehjahr: season.matches.filter((m) => m.date >= halfCutoff).length,
+    }),
+    [season, halfCutoff],
+  )
+
+  const hallenMatches = halfMatches.filter((match) => match.competitionType === 'halle')
   const hasU15HallenTeams = hallenMatches.some(
     (match) => match.id.startsWith('u15i-') || match.id.startsWith('u15ii-'),
   )
@@ -34,7 +72,7 @@ export default function MatchList({ season, onOpen }) {
   const tabs = useMemo(() => {
     const leagues = new Map()
     const others = new Map()
-    for (const match of season.matches) {
+    for (const match of halfMatches) {
       const meta = tabMeta(match)
       if (meta.kind === 'liga') {
         if (!leagues.has(meta.key)) {
@@ -50,19 +88,19 @@ export default function MatchList({ season, onOpen }) {
       }
     }
     return [
-      { key: 'all', label: 'Alle', count: season.matches.length },
+      { key: 'all', label: 'Alle', count: halfMatches.length },
       ...[...leagues.values()].sort((a, b) => a.first.localeCompare(b.first)),
       ...[...others.values()].sort((a, b) => a.order - b.order),
       {
         key: 'scorers',
         label: 'Torschützen',
-        count: computeScorerStats(season.matches).tsv.filter((s) => s.goals > 0).length,
+        count: computeScorerStats(halfMatches).tsv.filter((s) => s.goals > 0).length,
       },
     ]
-  }, [season])
+  }, [halfMatches])
 
   const matches = useMemo(() => {
-    return season.matches
+    return halfMatches
       .filter((match) => {
         if (activeTab !== 'all' && tabMeta(match).key !== activeTab) return false
         if (activeTab === 'halle' && hallenTeam === 'u15i') return match.id.startsWith('u15i-')
@@ -70,7 +108,41 @@ export default function MatchList({ season, onOpen }) {
         return true
       })
       .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))
-  }, [season, activeTab, hallenTeam])
+  }, [halfMatches, activeTab, hallenTeam])
+
+  const leagueComps = [...new Set(season.matches.filter((m) => m.competitionType === 'liga' && m.gf != null).map((m) => m.competition))]
+  const availableTables = leagueComps
+    .flatMap((comp) => {
+      const prefix = `${season.id}__${comp}`
+      const suffixRank = (key) =>
+        key === prefix ? 0 : key.endsWith('__herbst') ? 1 : key.endsWith('__aufstieg') ? 2 : key.endsWith('__abstieg') ? 3 : 4
+      return Object.entries(tables)
+        .filter(([key]) => key === prefix || key.startsWith(`${prefix}__`))
+        .sort(([a], [b]) => suffixRank(a) - suffixRank(b) || a.localeCompare(b))
+        .map(([, table]) => ({ comp, table }))
+    })
+    .filter((x) => x.table?.rows?.length)
+
+  const visibleTables = availableTables.filter(
+    ({ table }) => !table.half || table.half === 'all' || table.half === halfTab,
+  )
+
+  const matchesForTeam = (team, comp) =>
+    season.matches
+      .filter((m) => isPlayed(m) && m.competition === comp && teamMatchesOpponent(team, canonicalOpponent(m.opponent)))
+      .map((m) => ({ ...m, seasonId: season.id, seasonLabel: season.label, seasonAge: season.age }))
+
+  const tableOpponentMatches = tableOpponent ? matchesForTeam(tableOpponent.team, tableOpponent.comp) : []
+  const tableOpponentStats = computeStats(tableOpponentMatches)
+  const tableOpponentRow = {
+    played: tableOpponentStats.played,
+    wins: tableOpponentStats.wins,
+    draws: tableOpponentStats.draws,
+    losses: tableOpponentStats.losses,
+    gf: tableOpponentStats.goalsFor,
+    ga: tableOpponentStats.goalsAgainst,
+    points: tableOpponentStats.wins * 3 + tableOpponentStats.draws,
+  }
 
   if (season.matches.length === 0) {
     return (
@@ -87,6 +159,28 @@ export default function MatchList({ season, onOpen }) {
 
   return (
     <div className="match-list-wrap">
+      <div className="match-tabs halbrunden-tabs" role="tablist" aria-label="Saisonhälfte auswählen">
+        {[
+          { key: 'herbst', label: 'Herbstrunde', count: halfCounts.herbst },
+          { key: 'fruehjahr', label: 'Frühjahrsrunde', count: halfCounts.fruehjahr },
+        ].map((tab) => (
+          <button
+            key={tab.key}
+            type="button"
+            role="tab"
+            aria-selected={halfTab === tab.key}
+            className={`match-tab ${halfTab === tab.key ? 'is-active' : ''}`}
+            onClick={() => {
+              onHalfChange?.(tab.key)
+              setActiveTab('all')
+            }}
+          >
+            {tab.label}
+            <span className="match-tab-count">{tab.count}</span>
+          </button>
+        ))}
+      </div>
+
       <div className="match-tabs match-filter-pills" role="tablist" aria-label="Wettbewerbe auswählen">
         {tabs.map((tab) => (
           <button
@@ -125,9 +219,36 @@ export default function MatchList({ season, onOpen }) {
         </div>
       )}
 
+      {visibleTables.length > 0 && (
+        <CollapsibleSection
+          id={`endtabelle-${season.id}`}
+          className="endtabelle-section"
+          title={visibleTables.length === 1 ? `Endtabelle · ${visibleTables[0].table.label || visibleTables[0].comp}` : 'Endtabelle'}
+          icon={<Trophy size={16} />}
+          open={tableOpen}
+          onToggle={() => setTableOpen((value) => !value)}
+        >
+          {visibleTables.map(({ comp, table }) => (
+            <div key={table.sourceUrl || comp} className="standings-wrap">
+              {visibleTables.length > 1 && <div className="standings-comp">{table.label || comp}</div>}
+              <StandingsTable
+                rows={table.rows}
+                isLinkable={(team) => matchesForTeam(team, comp).length > 0}
+                onTeamOpen={(team) => setTableOpponent({ team, comp })}
+              />
+              <p className="table-source">
+                Quelle: <a href={table.sourceUrl} target="_blank" rel="noreferrer">fussball.de</a>
+                {table.fetchedAt && <> · Stand {new Date(table.fetchedAt).toLocaleDateString('de-DE')}</>}
+              </p>
+              <p className="table-source">Ein Team anklicken, um alle Spiele gegen ihn zu sehen.</p>
+            </div>
+          ))}
+        </CollapsibleSection>
+      )}
+
       {activeTab === 'scorers' ? (
         <div className="scorer-tab-wrap">
-          <ScorerStats matches={season.matches} />
+          <ScorerStats matches={halfMatches} />
         </div>
       ) : matches.length === 0 ? (
         <div className="empty-state compact">
@@ -139,6 +260,19 @@ export default function MatchList({ season, onOpen }) {
             <MatchCard key={match.id} match={match} onOpen={onOpen} />
           ))}
         </div>
+      )}
+
+      {tableOpponent && tableOpponentMatches.length > 0 && (
+        <OpponentMatchesModal
+          opponent={tableOpponentMatches[0].opponent}
+          row={tableOpponentRow}
+          matches={tableOpponentMatches}
+          onClose={() => setTableOpponent(null)}
+          onOpenMatch={(match) => {
+            setTableOpponent(null)
+            onOpen(match)
+          }}
+        />
       )}
     </div>
   )

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import SeasonTabs from './components/SeasonTabs.jsx'
-import SeasonSummary from './components/SeasonSummary.jsx'
+import SeasonSummary, { SeasonHeading } from './components/SeasonSummary.jsx'
 import MatchList from './components/MatchList.jsx'
 import OpponentStats from './components/OpponentStats.jsx'
 import GoalStats from './components/GoalStats.jsx'
@@ -38,6 +38,7 @@ export default function App() {
 
   const [mainTab, setMainTab] = useState('saisonspiele')
   const [statsTab, setStatsTab] = useState('spiel')
+  const [halfTab, setHalfTab] = useState('herbst')
 
   useEffect(() => {
     const syncFromHash = () => {
@@ -107,16 +108,12 @@ export default function App() {
                   setActiveSeasonId(id)
                   setSelectedMatch(null)
                   setSelectedMatchSeason(null)
+                  setHalfTab('herbst')
                 }}
               />
 
-              <SeasonSummary
-                season={activeSeason}
-                tables={tables}
-                onOpenMatch={(match) =>
-                  openMatch(match, seasons.find((season) => season.id === match.seasonId) ?? activeSeason)
-                }
-              />
+              <SeasonHeading season={activeSeason} />
+
               <div className="section-head compact spiele-head">
                 <span className="section-kicker">Spiele</span>
                 <h2>Alle Partien im Überblick</h2>
@@ -125,8 +122,18 @@ export default function App() {
               <MatchList
                 key={activeSeason.id}
                 season={activeSeason}
+                tables={tables}
+                halfTab={halfTab}
+                onHalfChange={setHalfTab}
                 onOpen={(match) => openMatch(match, activeSeason)}
               />
+
+              <div className="section-head compact spiele-head">
+                <span className="section-kicker">Statistik</span>
+                <h2>Bilanz, Form und Highlights</h2>
+              </div>
+
+              <SeasonSummary season={activeSeason} />
             </div>
           )}
 
