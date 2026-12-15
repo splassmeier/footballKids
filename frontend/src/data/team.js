@@ -7574,7 +7574,18 @@ export const seasons = [
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u11-vsk-osterholz-sch-i-u11/-/spiel/02LU9OA4IS000000VS5489B4VUAB0UC4"
       }
     ],
-    "leagueTables": []
+    "leagueTables": [
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02J22NBRC4000004VS5489B3VVJBNKII-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02L7KEQIJO000004VS5489B4VUJFN7NU-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      }
+    ]
   }
 ,
   {
@@ -7899,6 +7910,17 @@ export const seasons = [
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-i-u10-sv-pennigbuettel-u10/-/spiel/02IBK3H16S000000VS5489B3VS27R2HJ"
       }
     ],
-    "leagueTables": []
+    "leagueTables": [
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02FBAJPA3K000004VS5489B4VSG06PAH-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      },
+      {
+        "competition": "Kreisliga",
+        "staffelId": "02HLEM473S000004VS5489B3VSH8BM2L-G",
+        "teamId": "0206A2IFPS000000VS548984VV30KF68"
+      }
+    ]
   }
 ]

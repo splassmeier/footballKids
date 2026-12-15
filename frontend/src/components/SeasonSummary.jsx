@@ -73,7 +73,13 @@ export default function SeasonSummary({ season, tables = {}, onOpenMatch }) {
   const extra = computeSeasonStats(season)
   const leagueComps = [...new Set(season.matches.filter((m) => m.competitionType === 'liga' && m.gf != null).map((m) => m.competition))]
   const availableTables = leagueComps
-    .map((comp) => ({ comp, table: tables[`${season.id}__${comp}`] }))
+    .flatMap((comp) => {
+      const prefix = `${season.id}__${comp}`
+      return Object.entries(tables)
+        .filter(([key]) => key === prefix || key.startsWith(`${prefix}__`))
+        .sort(([a], [b]) => (a === prefix ? -1 : b === prefix ? 1 : a.localeCompare(b)))
+        .map(([, table]) => ({ comp, table }))
+    })
     .filter((x) => x.table?.rows?.length)
 
   const matchesForTeam = (team, comp) =>
@@ -221,8 +227,8 @@ export default function SeasonSummary({ season, tables = {}, onOpenMatch }) {
               onToggle={() => setTableOpen((value) => !value)}
             >
               {availableTables.map(({ comp, table }) => (
-                <div key={comp} className="standings-wrap">
-                  {availableTables.length > 1 && <div className="standings-comp">{comp}</div>}
+                <div key={table.sourceUrl || comp} className="standings-wrap">
+                  {availableTables.length > 1 && <div className="standings-comp">{table.label || comp}</div>}
                   <StandingsTable
                     rows={table.rows}
                     isLinkable={(team) => matchesForTeam(team, comp).length > 0}
