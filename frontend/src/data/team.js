@@ -139,7 +139,77 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u15-germania-walsrode-u15-1/-/spiel/031D4K0H1O000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Levin Rix",
+              "number": "13"
+            },
+            {
+              "name": "Jakob Härter",
+              "number": "16"
+            },
+            {
+              "name": "Anton Helms",
+              "number": "18"
+            },
+            {
+              "name": "Rico Kurz",
+              "number": "19"
+            },
+            {
+              "name": "Jonas Blanke",
+              "number": "20"
+            },
+            {
+              "name": "Yannis Obenauf",
+              "number": "1"
+            },
+            {
+              "name": "Philipp Bombien",
+              "number": "7"
+            },
+            {
+              "name": "Jonsi Klaas Eggert",
+              "number": "8"
+            },
+            {
+              "name": "Till Hiller",
+              "number": "9"
+            },
+            {
+              "name": "Ben Kaiser",
+              "number": "11"
+            },
+            {
+              "name": "Niembro Solot Santiago",
+              "number": "12"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Noah Klaus Sackmann",
+              "number": "3"
+            },
+            {
+              "name": "Lasse Stimming",
+              "number": "5"
+            },
+            {
+              "name": "Philean Heinrich Johannes von Haslingen",
+              "number": "6"
+            },
+            {
+              "name": "Paulinus Reese",
+              "number": "10"
+            },
+            {
+              "name": "Jesse Knocks",
+              "number": "17"
+            }
+          ]
+        }
       },
       {
         "id": "u15-2",
@@ -258,7 +328,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/sv-lilienthal-falk-u15-tsv-st-juergen-u15/-/spiel/031D4K0GTS000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "Thies Kegler",
+              "number": "7"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Emma Klefeker",
+              "number": "15"
+            },
+            {
+              "name": "Noem Solomon Mikel Gezorreck",
+              "number": "17"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            },
+            {
+              "name": "Finn Löscher",
+              "number": "23"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Elijah Thien Vu",
+              "number": "33"
+            }
+          ]
+        }
       },
       {
         "id": "u15-3",
@@ -373,7 +509,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u15-fc-verden-04-u15/-/spiel/031D4K0GS4000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Ole Bartels",
+              "number": "10"
+            },
+            {
+              "name": "Mats Dahlenberg",
+              "number": "11"
+            },
+            {
+              "name": "Colin Zerbst",
+              "number": "18"
+            },
+            {
+              "name": "Ben Eckloff",
+              "number": "19"
+            },
+            {
+              "name": "Michal Koziol",
+              "number": "20"
+            },
+            {
+              "name": "Marcel weidenkeller",
+              "number": "1"
+            },
+            {
+              "name": "Jonas Ponkratov",
+              "number": "2"
+            },
+            {
+              "name": "Mattis Luca Schneider",
+              "number": "4"
+            },
+            {
+              "name": "Tomke Seifert",
+              "number": "6"
+            },
+            {
+              "name": "Klaas Göbbert",
+              "number": "7"
+            },
+            {
+              "name": "Matteo Quell",
+              "number": "9"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Till Berghausen",
+              "number": "3"
+            },
+            {
+              "name": "Rohan lso",
+              "number": "13"
+            },
+            {
+              "name": "Maximilian Quiring",
+              "number": "16"
+            },
+            {
+              "name": "Lars Eichholz",
+              "number": "17"
+            }
+          ]
+        }
       },
       {
         "id": "u15-po-1",
@@ -492,6 +694,80 @@ export const seasons = [
             {
               "name": "Tim Haltermann",
               "number": "29"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Fynn Ole Lomnytschuk",
+              "number": "11"
+            },
+            {
+              "name": "Lenny Block",
+              "number": "12"
+            },
+            {
+              "name": "Jasper Henrik Martens",
+              "number": "14"
+            },
+            {
+              "name": "Patrick Lembcke",
+              "number": "16"
+            },
+            {
+              "name": "Paul Kruse",
+              "number": "17"
+            },
+            {
+              "name": "Ben Johann Klintworth",
+              "number": "21"
+            },
+            {
+              "name": "Luca lntzen",
+              "number": "5"
+            },
+            {
+              "name": "Henri Tödter",
+              "number": "7"
+            },
+            {
+              "name": "Noah willen",
+              "number": "8"
+            },
+            {
+              "name": "Noah Albers",
+              "number": "9"
+            },
+            {
+              "name": "Liam Etienne Meibohm",
+              "number": "10"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Mattis westermann",
+              "number": "22"
+            },
+            {
+              "name": "Tjare Gerken",
+              "number": "3"
+            },
+            {
+              "name": "Mika Ludwig",
+              "number": "13"
+            },
+            {
+              "name": "Maximilian Findeisen",
+              "number": "15"
+            },
+            {
+              "name": "Noah Stripling",
+              "number": "18"
+            },
+            {
+              "name": "Max Ludwig Maximilian Paul Meybohm",
+              "number": "19"
             }
           ]
         }
@@ -631,7 +907,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/jsg-loewen-u15-tsv-st-juergen-u15/-/spiel/031D4K0GLS000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Janna Behrmann",
+              "number": "1"
+            },
+            {
+              "name": "Oskar Jaracz",
+              "number": "3"
+            },
+            {
+              "name": "Sebastian Herlitz",
+              "number": "4"
+            },
+            {
+              "name": "Elias werner",
+              "number": "6"
+            },
+            {
+              "name": "Louis Danielsson",
+              "number": "7"
+            },
+            {
+              "name": "Jano Quest",
+              "number": "8"
+            },
+            {
+              "name": "Paul Röpke",
+              "number": "10"
+            },
+            {
+              "name": "lsmail Osman",
+              "number": "14"
+            },
+            {
+              "name": "Finn Brommer",
+              "number": "17"
+            },
+            {
+              "name": "Tom Volkmann",
+              "number": "18"
+            },
+            {
+              "name": "Tim Hammer",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Nico Meyer",
+              "number": "20"
+            },
+            {
+              "name": "Luan Tran",
+              "number": "5"
+            },
+            {
+              "name": "Till-Jonathan Schreiter",
+              "number": "15"
+            },
+            {
+              "name": "Can Luca Sekeryemez",
+              "number": "21"
+            }
+          ]
+        }
       },
       {
         "id": "u15-5",
@@ -751,7 +1093,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/germania-walsrode-u15-1-tsv-st-juergen-u15/-/spiel/031D4K0GK4000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Yannis Obenauf",
+              "number": "1"
+            },
+            {
+              "name": "Noah Klaus Sackmann",
+              "number": "3"
+            },
+            {
+              "name": "Philipp Bombien",
+              "number": "7"
+            },
+            {
+              "name": "Jonsi Klaas Eggert",
+              "number": "8"
+            },
+            {
+              "name": "Ben Kaiser",
+              "number": "11"
+            },
+            {
+              "name": "Niembro Solot Santiago",
+              "number": "12"
+            },
+            {
+              "name": "Levin Rix",
+              "number": "13"
+            },
+            {
+              "name": "Jonas Hollatz",
+              "number": "15"
+            },
+            {
+              "name": "Jesse Knocks",
+              "number": "17"
+            },
+            {
+              "name": "Rico Kurz",
+              "number": "19"
+            },
+            {
+              "name": "Jonas Blanke",
+              "number": "20"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Lasse Stimming",
+              "number": "5"
+            },
+            {
+              "name": "Till Hiller",
+              "number": "9"
+            },
+            {
+              "name": "Jakob Härter",
+              "number": "16"
+            },
+            {
+              "name": "Anton Helms",
+              "number": "18"
+            }
+          ]
+        }
       },
       {
         "id": "u15-fs-3",
@@ -861,7 +1269,65 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u15-sv-lilienthal-falk-u15/-/spiel/031D4K0GGO000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Noem Solomon Mikel Gezorreck",
+              "number": "17"
+            },
+            {
+              "name": "Finn Löscher",
+              "number": "23"
+            },
+            {
+              "name": "Elijah Thien Vu",
+              "number": "33"
+            },
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "Thies Kegler",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            }
+          ]
+        }
       },
       {
         "id": "u15-fs-4",
@@ -1006,7 +1472,69 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/fc-verden-04-u15-tsv-st-juergen-u15/-/spiel/031D4K0GES000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Marcel weidenkeller",
+              "number": "1"
+            },
+            {
+              "name": "Jonas Ponkratov",
+              "number": "2"
+            },
+            {
+              "name": "Till Berghausen",
+              "number": "3"
+            },
+            {
+              "name": "Mattis Luca Schneider",
+              "number": "4"
+            },
+            {
+              "name": "Tomke Seifert",
+              "number": "6"
+            },
+            {
+              "name": "Klaas Göbbert",
+              "number": "7"
+            },
+            {
+              "name": "Matteo Quell",
+              "number": "9"
+            },
+            {
+              "name": "Ole Bartels",
+              "number": "10"
+            },
+            {
+              "name": "Rohan lso",
+              "number": "13"
+            },
+            {
+              "name": "Ben Eckloff",
+              "number": "19"
+            },
+            {
+              "name": "Michal Koziol",
+              "number": "20"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Eren Gülalan",
+              "number": "8"
+            },
+            {
+              "name": "Piet Schröder",
+              "number": "15"
+            },
+            {
+              "name": "Lars Eichholz",
+              "number": "17"
+            }
+          ]
+        }
       },
       {
         "id": "u15-8",
@@ -1129,7 +1657,65 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u15-jsg-loewen-u15/-/spiel/031D4K0G8K000000VS5489BUVUR5FS5A",
         "competition": "Landesliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Paul Röpke",
+              "number": "10"
+            },
+            {
+              "name": "Leon Roßberg",
+              "number": "13"
+            },
+            {
+              "name": "Finn Brommer",
+              "number": "17"
+            },
+            {
+              "name": "Tom Volkmann",
+              "number": "18"
+            },
+            {
+              "name": "Tim Hammer",
+              "number": "19"
+            },
+            {
+              "name": "Nico Meyer",
+              "number": "20"
+            },
+            {
+              "name": "Thilo Siemers",
+              "number": "2"
+            },
+            {
+              "name": "Oskar Jaracz",
+              "number": "3"
+            },
+            {
+              "name": "Sebastian Herlitz",
+              "number": "4"
+            },
+            {
+              "name": "Louis Danielsson",
+              "number": "7"
+            },
+            {
+              "name": "Jano Quest",
+              "number": "8"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Emilio Carlucci",
+              "number": "16"
+            },
+            {
+              "name": "Can Luca Sekeryemez",
+              "number": "21"
+            }
+          ]
+        }
       },
       {
         "id": "u15ii-hm-1",
@@ -1180,6 +1766,47 @@ export const seasons = [
             {
               "name": "Ben-Luca Kuhn",
               "number": "10"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Nikita Schröder",
+              "number": "1"
+            },
+            {
+              "name": "Emilia Kellersmann",
+              "number": "3"
+            },
+            {
+              "name": "Emil Michel Krentzel",
+              "number": "4"
+            },
+            {
+              "name": "Jaron Böcker",
+              "number": "6"
+            },
+            {
+              "name": "Lukas Martini",
+              "number": "7"
+            },
+            {
+              "name": "Linus Meyerdierks",
+              "number": "8"
+            },
+            {
+              "name": "Tamino Müller",
+              "number": "9"
+            },
+            {
+              "name": "Bjarne Kramp",
+              "number": "13"
+            },
+            {
+              "name": "Simon Lück",
+              "number": "20"
             }
           ],
           "subs": []
@@ -1237,6 +1864,43 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "Leo Danny Collon",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -1288,6 +1952,39 @@ export const seasons = [
             {
               "name": "Cenk Obarowski",
               "number": "21"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "Bohdan Pylypenko",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
             }
           ],
           "subs": []
@@ -1345,6 +2042,47 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Lean Fynn Martin Dederke",
+              "number": "1"
+            },
+            {
+              "name": "Noah Stelljes",
+              "number": "11"
+            },
+            {
+              "name": "Darian wickart",
+              "number": "12"
+            },
+            {
+              "name": "Felix Flathmann",
+              "number": "15"
+            },
+            {
+              "name": "Jacob Arndt",
+              "number": "17"
+            },
+            {
+              "name": "Ben Matti Schulz",
+              "number": "18"
+            },
+            {
+              "name": "Ben Steen",
+              "number": "19"
+            },
+            {
+              "name": "Toni Johannes Deppe",
+              "number": "20"
+            },
+            {
+              "name": "Janiar Mohamad",
+              "number": "21"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -1396,6 +2134,43 @@ export const seasons = [
             {
               "name": "Cenk Obarowski",
               "number": "21"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Emma Klefeker",
+              "number": "15"
+            },
+            {
+              "name": "Lasse Prenntzell",
+              "number": "22"
+            },
+            {
+              "name": "Finn Löscher",
+              "number": "23"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "1"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
             }
           ],
           "subs": []
@@ -1453,6 +2228,39 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "Thies Kegler",
+              "number": "7"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Noem Solomon Mikel Gezorreck",
+              "number": "17"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "21"
+            },
+            {
+              "name": "Elijah Thien Vu",
+              "number": "33"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -1504,6 +2312,47 @@ export const seasons = [
             {
               "name": "Jonte Hufe",
               "number": "11"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Berat Mohammed Oktan",
+              "number": "1"
+            },
+            {
+              "name": "Ahmad Almustafa",
+              "number": "2"
+            },
+            {
+              "name": "Almedin Zabelji",
+              "number": "8"
+            },
+            {
+              "name": "Raafat Haydar Salih",
+              "number": "10"
+            },
+            {
+              "name": "Amir Kadzharov",
+              "number": "11"
+            },
+            {
+              "name": "Armen Karam ldo",
+              "number": "12"
+            },
+            {
+              "name": "Martin Santiago Rodriguez Olarte",
+              "number": "15"
+            },
+            {
+              "name": "Jannik Meyer",
+              "number": "18"
+            },
+            {
+              "name": "Mohamad Omar",
+              "number": "19"
             }
           ],
           "subs": []
@@ -1561,6 +2410,47 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Kjell Ole Beckmann",
+              "number": "8"
+            },
+            {
+              "name": "Jonas Jonte Biedermann",
+              "number": "10"
+            },
+            {
+              "name": "Leonard werner",
+              "number": "14"
+            },
+            {
+              "name": "Ahmad Saloum",
+              "number": "18"
+            },
+            {
+              "name": "Levin Jordan",
+              "number": "1"
+            },
+            {
+              "name": "wilko wätjen",
+              "number": "3"
+            },
+            {
+              "name": "Hessam Segerati",
+              "number": "4"
+            },
+            {
+              "name": "Ben Murken",
+              "number": "5"
+            },
+            {
+              "name": "Michael Erpel",
+              "number": "7"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -1615,6 +2505,39 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Jaron-Noel Krensellack",
+              "number": "4"
+            },
+            {
+              "name": "Connor Opitz",
+              "number": "2"
+            },
+            {
+              "name": "Leo Mehrtens",
+              "number": "7"
+            },
+            {
+              "name": "Elias Naujoks",
+              "number": "11"
+            },
+            {
+              "name": "Ahmad Ahmad",
+              "number": "12"
+            },
+            {
+              "name": "Diana Zielke",
+              "number": "21"
+            },
+            {
+              "name": "lnga Hoppe",
+              "number": "22"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -1666,6 +2589,35 @@ export const seasons = [
             {
               "name": "Tim Haltermann",
               "number": "29"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
             }
           ],
           "subs": []
@@ -1893,6 +2845,72 @@ export const seasons = [
               "number": "3"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "Lenn Elia Tiemann",
+              "number": "22"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "Taylor-Damian Stroech",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            }
+          ]
         }
       },
       {
@@ -2051,6 +3069,56 @@ export const seasons = [
               "number": "20"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Leo Luca Prazmowski",
+              "number": "16"
+            },
+            {
+              "name": "Linus Menken",
+              "number": "24"
+            },
+            {
+              "name": "Levin Köhn",
+              "number": "25"
+            },
+            {
+              "name": "Alon Kwapisz Berkman",
+              "number": "27"
+            },
+            {
+              "name": "Luis Kahmann",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Omer Alabssi",
+              "number": "12"
+            },
+            {
+              "name": "Cristiano de Almeida Nobre",
+              "number": "14"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Lukas Felix werner",
+              "number": "13"
+            },
+            {
+              "name": "Mohammad Saleh Sadeqi",
+              "number": "32"
+            }
+          ]
         }
       },
       {
@@ -2148,6 +3216,76 @@ export const seasons = [
             {
               "name": "Tristan Gnewuch",
               "number": "5"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Robert Hottmann",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
+            },
+            {
+              "name": "Paulin Saße",
+              "number": "22"
             }
           ]
         }
@@ -2264,6 +3402,64 @@ export const seasons = [
               "number": "16"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "20"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            }
+          ]
         }
       },
       {
@@ -2332,6 +3528,60 @@ export const seasons = [
             },
             {
               "name": "Jonte Repke",
+              "number": "13"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Kjell Ole Beckmann",
+              "number": "8"
+            },
+            {
+              "name": "Aaron Bohling",
+              "number": "9"
+            },
+            {
+              "name": "Johan Paul Janshen",
+              "number": "10"
+            },
+            {
+              "name": "Mehmet-Ali Yigen",
+              "number": "11"
+            },
+            {
+              "name": "Ntazana Müller",
+              "number": "15"
+            },
+            {
+              "name": "Levin Jordan",
+              "number": "1"
+            },
+            {
+              "name": "Joris Blome",
+              "number": "2"
+            },
+            {
+              "name": "Elias Zimmer",
+              "number": "3"
+            },
+            {
+              "name": "Hessam Segerati",
+              "number": "4"
+            },
+            {
+              "name": "wilko wätjen",
+              "number": "6"
+            },
+            {
+              "name": "Michael Erpel",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Alexander Matthias Kuckert",
               "number": "13"
             }
           ]
@@ -2454,6 +3704,72 @@ export const seasons = [
               "number": "17"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
+            },
+            {
+              "name": "k.A.",
+              "number": "26"
+            },
+            {
+              "name": "k.A.",
+              "number": "28"
+            },
+            {
+              "name": "k.A.",
+              "number": "29"
+            },
+            {
+              "name": "k.A.",
+              "number": "30"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            },
+            {
+              "name": "k.A.",
+              "number": "34"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "32"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "35"
+            }
+          ]
         }
       },
       {
@@ -2570,6 +3886,68 @@ export const seasons = [
               "number": "16"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Lean Fynn Martin Dederke",
+              "number": "1"
+            },
+            {
+              "name": "Finn Kimi Krohn",
+              "number": "4"
+            },
+            {
+              "name": "Luis-Elia Scharke",
+              "number": "7"
+            },
+            {
+              "name": "Sarmand Padewska",
+              "number": "9"
+            },
+            {
+              "name": "Noah Stelljes",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "Justus Höner zu Guntenhausen",
+              "number": "14"
+            },
+            {
+              "name": "Nico Steen",
+              "number": "16"
+            },
+            {
+              "name": "Jacob Arndt",
+              "number": "17"
+            },
+            {
+              "name": "Ben Matti Schulz",
+              "number": "18"
+            },
+            {
+              "name": "Ben Steen",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Tobias Ostersehlt",
+              "number": "2"
+            },
+            {
+              "name": "Bent Asmann",
+              "number": "3"
+            },
+            {
+              "name": "Toni Johannes Deppe",
+              "number": "20"
+            }
+          ]
         }
       },
       {
@@ -2675,7 +4053,81 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/fc-verden-04-u14-tsv-st-juergen-u14/-/spiel/02VDNUMD58000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Marcel weidenkeller",
+              "number": "1"
+            },
+            {
+              "name": "Jonas Ponkratov",
+              "number": "2"
+            },
+            {
+              "name": "Mattis Luca Schneider",
+              "number": "4"
+            },
+            {
+              "name": "Max Oliver Bilda",
+              "number": "5"
+            },
+            {
+              "name": "Tomke Seifert",
+              "number": "6"
+            },
+            {
+              "name": "Klaas Göbbert",
+              "number": "7"
+            },
+            {
+              "name": "Matteo Quell",
+              "number": "9"
+            },
+            {
+              "name": "Mats Dahlenberg",
+              "number": "11"
+            },
+            {
+              "name": "Rohan lso",
+              "number": "13"
+            },
+            {
+              "name": "Lars Eichholz",
+              "number": "17"
+            },
+            {
+              "name": "Ben Eckloff",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Piet Schröder",
+              "number": "15"
+            },
+            {
+              "name": "Eren Gülalan",
+              "number": "8"
+            },
+            {
+              "name": "Ole Bartels",
+              "number": "10"
+            },
+            {
+              "name": "Amir Adel Shakir",
+              "number": "12"
+            },
+            {
+              "name": "Derek Geißler",
+              "number": "14"
+            },
+            {
+              "name": "Maximilian Quiring",
+              "number": "16"
+            }
+          ]
+        }
       },
       {
         "id": "u14-2",
@@ -2767,7 +4219,69 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u14-jsg-loewen-u14/-/spiel/02VDNUMCUK000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Louis Danielsson",
+              "number": "11"
+            },
+            {
+              "name": "Levi Carl Koß",
+              "number": "14"
+            },
+            {
+              "name": "Emilio Carlucci",
+              "number": "16"
+            },
+            {
+              "name": "Finn Brommer",
+              "number": "17"
+            },
+            {
+              "name": "Tim Hammer",
+              "number": "19"
+            },
+            {
+              "name": "Janna Behrmann",
+              "number": "1"
+            },
+            {
+              "name": "Thilo Siemers",
+              "number": "2"
+            },
+            {
+              "name": "Oskar Jaracz",
+              "number": "3"
+            },
+            {
+              "name": "Elias werner",
+              "number": "6"
+            },
+            {
+              "name": "Jano Quest",
+              "number": "8"
+            },
+            {
+              "name": "Paul Röpke",
+              "number": "10"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Luan Tran",
+              "number": "5"
+            },
+            {
+              "name": "Filip Jaracz",
+              "number": "12"
+            },
+            {
+              "name": "Can Luca Sekeryemez",
+              "number": "21"
+            }
+          ]
+        }
       },
       {
         "id": "u14-3",
@@ -2887,7 +4401,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u14-sg-geestequelle-u14/-/spiel/02VDNUMD38000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "Justus Müller",
+              "number": "11"
+            },
+            {
+              "name": "Jan-Fiete Flathmann",
+              "number": "12"
+            },
+            {
+              "name": "Bastian Lennart Böhm",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "Keke Leon Hartig",
+              "number": "1"
+            },
+            {
+              "name": "Till Peimann",
+              "number": "3"
+            },
+            {
+              "name": "Moritz Alexander Maria Heinrich Lühmann",
+              "number": "5"
+            },
+            {
+              "name": "Mohammed Khalid Abdullah",
+              "number": "6"
+            },
+            {
+              "name": "Jakob Holst",
+              "number": "7"
+            },
+            {
+              "name": "Mattis Jakob Schaefer",
+              "number": "8"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "Shourash Barkal",
+              "number": "14"
+            },
+            {
+              "name": "Mats Stanze",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "99"
+            }
+          ]
+        }
       },
       {
         "id": "u14-4",
@@ -3007,7 +4587,65 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/sv-lilienthal-falk-u14-i-tsv-st-juergen-u14/-/spiel/02VDNUMCSO000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Noem Solomon Mikel Gezorreck",
+              "number": "17"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            },
+            {
+              "name": "Elijah Thien Vu",
+              "number": "33"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Omer Alabssi",
+              "number": "12"
+            },
+            {
+              "name": "Finn Löscher",
+              "number": "23"
+            }
+          ]
+        }
       },
       {
         "id": "u14-5",
@@ -3117,7 +4755,77 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u14-sv-rw-scheessel-u14/-/spiel/02VDNUMCPK000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Bosse willem Marquardt",
+              "number": "14"
+            },
+            {
+              "name": "Gabriel Naranjo Martinez",
+              "number": "15"
+            },
+            {
+              "name": "Mika Trochelmann",
+              "number": "17"
+            },
+            {
+              "name": "Piet Louis Müller",
+              "number": "24"
+            },
+            {
+              "name": "Tammo Hinrich Steinecke",
+              "number": "93"
+            },
+            {
+              "name": "Lotta Rathje",
+              "number": "81"
+            },
+            {
+              "name": "Lasse Humrich",
+              "number": "6"
+            },
+            {
+              "name": "Luca Seebeck",
+              "number": "7"
+            },
+            {
+              "name": "Paul Reichmann",
+              "number": "9"
+            },
+            {
+              "name": "Til Louis Busch",
+              "number": "10"
+            },
+            {
+              "name": "Elia Ebeling",
+              "number": "11"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Leon Seegelken",
+              "number": "1"
+            },
+            {
+              "name": "Makysm Litkevych",
+              "number": "20"
+            },
+            {
+              "name": "Magnus wichern",
+              "number": "21"
+            },
+            {
+              "name": "Timm Logemann",
+              "number": "30"
+            },
+            {
+              "name": "Diego Emmanuel Mendez Tocasuche",
+              "number": "79"
+            }
+          ]
+        }
       },
       {
         "id": "u14-6",
@@ -3223,7 +4931,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u14-fc-verden-04-u14/-/spiel/02VDNUMCMK000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Ole Bartels",
+              "number": "10"
+            },
+            {
+              "name": "Mats Dahlenberg",
+              "number": "11"
+            },
+            {
+              "name": "Rohan lso",
+              "number": "13"
+            },
+            {
+              "name": "Derek Geißler",
+              "number": "14"
+            },
+            {
+              "name": "Maximilian Quiring",
+              "number": "16"
+            },
+            {
+              "name": "Piet Schröder",
+              "number": "15"
+            },
+            {
+              "name": "Jonas Ponkratov",
+              "number": "2"
+            },
+            {
+              "name": "Mattis Luca Schneider",
+              "number": "4"
+            },
+            {
+              "name": "Max Oliver Bilda",
+              "number": "5"
+            },
+            {
+              "name": "Tomke Seifert",
+              "number": "6"
+            },
+            {
+              "name": "Klaas Göbbert",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Eren Gülalan",
+              "number": "8"
+            },
+            {
+              "name": "Amir Adel Shakir",
+              "number": "12"
+            },
+            {
+              "name": "Lars Eichholz",
+              "number": "17"
+            },
+            {
+              "name": "Ben Eckloff",
+              "number": "19"
+            }
+          ]
+        }
       },
       {
         "id": "u14-7",
@@ -3342,7 +5116,61 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/sg-geestequelle-u14-tsv-st-juergen-u14/-/spiel/02VDNUMCL0000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Keke Leon Hartig",
+              "number": "1"
+            },
+            {
+              "name": "Sheyar Baabo",
+              "number": "2"
+            },
+            {
+              "name": "Till Peimann",
+              "number": "3"
+            },
+            {
+              "name": "Moritz Alexander Maria Heinrich Lühmann",
+              "number": "5"
+            },
+            {
+              "name": "Jakob Holst",
+              "number": "7"
+            },
+            {
+              "name": "Moein Morteza",
+              "number": "8"
+            },
+            {
+              "name": "Jaret Brandt",
+              "number": "10"
+            },
+            {
+              "name": "Justus Müller",
+              "number": "11"
+            },
+            {
+              "name": "Jan-Fiete Flathmann",
+              "number": "12"
+            },
+            {
+              "name": "Bastian Lennart Böhm",
+              "number": "13"
+            },
+            {
+              "name": "Mats Stanze",
+              "number": "17"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Marlon Schröder",
+              "number": "4"
+            }
+          ]
+        }
       },
       {
         "id": "u14-8",
@@ -3472,7 +5300,73 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/jsg-loewen-u14-tsv-st-juergen-u14/-/spiel/02VDNUMCG0000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Janna Behrmann",
+              "number": "1"
+            },
+            {
+              "name": "Thilo Siemers",
+              "number": "2"
+            },
+            {
+              "name": "Oskar Jaracz",
+              "number": "3"
+            },
+            {
+              "name": "Luan Tran",
+              "number": "5"
+            },
+            {
+              "name": "Elias werner",
+              "number": "6"
+            },
+            {
+              "name": "Jano Quest",
+              "number": "8"
+            },
+            {
+              "name": "Paul Röpke",
+              "number": "10"
+            },
+            {
+              "name": "Louis Danielsson",
+              "number": "11"
+            },
+            {
+              "name": "Levi Carl Koß",
+              "number": "14"
+            },
+            {
+              "name": "Finn Brommer",
+              "number": "17"
+            },
+            {
+              "name": "Tim Hammer",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Filip Jaracz",
+              "number": "12"
+            },
+            {
+              "name": "Till-Jonathan Schreiter",
+              "number": "15"
+            },
+            {
+              "name": "Emilio Carlucci",
+              "number": "16"
+            },
+            {
+              "name": "Can Luca Sekeryemez",
+              "number": "21"
+            }
+          ]
+        }
       },
       {
         "id": "u14-9",
@@ -3591,7 +5485,65 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/tsv-st-juergen-u14-sv-lilienthal-falk-u14-i/-/spiel/02VDNUMCE8000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Noem Solomon Mikel Gezorreck",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            },
+            {
+              "name": "Finn Löscher",
+              "number": "23"
+            },
+            {
+              "name": "Elijah Thien Vu",
+              "number": "33"
+            },
+            {
+              "name": "Emma Klefeker",
+              "number": "34"
+            },
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Levi Elias Kühn",
+              "number": "5"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            }
+          ]
+        }
       },
       {
         "id": "u14-10",
@@ -3732,7 +5684,77 @@ export const seasons = [
         },
         "fussballUrl": "https://www.fussball.de/spiel/sv-rw-scheessel-u14-tsv-st-juergen-u14/-/spiel/02VDNUMCBK000000VS5489BUVVS4GHTL",
         "competition": "Bezirksliga",
-        "competitionType": "liga"
+        "competitionType": "liga",
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Lotta Rathje",
+              "number": "81"
+            },
+            {
+              "name": "Lasse Humrich",
+              "number": "6"
+            },
+            {
+              "name": "Luca Seebeck",
+              "number": "7"
+            },
+            {
+              "name": "Paul Reichmann",
+              "number": "9"
+            },
+            {
+              "name": "Til Louis Busch",
+              "number": "10"
+            },
+            {
+              "name": "Bosse willem Marquardt",
+              "number": "14"
+            },
+            {
+              "name": "Gabriel Naranjo Martinez",
+              "number": "15"
+            },
+            {
+              "name": "Mika Trochelmann",
+              "number": "17"
+            },
+            {
+              "name": "Timm Logemann",
+              "number": "30"
+            },
+            {
+              "name": "Diego Emmanuel Mendez Tocasuche",
+              "number": "79"
+            },
+            {
+              "name": "Pepe Maximilian Möhlendick",
+              "number": "99"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Leon Seegelken",
+              "number": "1"
+            },
+            {
+              "name": "Silas Klawitter",
+              "number": "4"
+            },
+            {
+              "name": "Magnus wichern",
+              "number": "21"
+            },
+            {
+              "name": "Piet Louis Müller",
+              "number": "24"
+            },
+            {
+              "name": "Jonas Grube",
+              "number": "66"
+            }
+          ]
+        }
       }
     ],
     "leagueTables": [
@@ -3824,6 +5846,64 @@ export const seasons = [
             {
               "name": "Cenk Obarowski",
               "number": "21"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "Noah wolff",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Ben Manke",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "30"
             }
           ]
         }
@@ -3920,6 +6000,60 @@ export const seasons = [
               "number": "21"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            },
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Hemen Moslim Ali",
+              "number": "8"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Elias Lepschy",
+              "number": "21"
+            }
+          ]
         }
       },
       {
@@ -3989,6 +6123,56 @@ export const seasons = [
             {
               "name": "Cenk Obarowski",
               "number": "21"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Lias Berendt",
+              "number": "9"
+            },
+            {
+              "name": "Sander Schlesselmann",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "Marten Lühmann",
+              "number": "15"
+            },
+            {
+              "name": "Joris Heins",
+              "number": "1"
+            },
+            {
+              "name": "Tewes Brandtjen",
+              "number": "3"
+            },
+            {
+              "name": "Mattis Brandtjen",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "Linus Korn",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "Max Steffens",
+              "number": "8"
             }
           ]
         }
@@ -4075,6 +6259,64 @@ export const seasons = [
               "number": "17"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "Armen Karam ldo",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "Max Stolz",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "20"
+            },
+            {
+              "name": "k.A.",
+              "number": "27"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "23"
+            },
+            {
+              "name": "k.A.",
+              "number": "24"
+            }
+          ]
         }
       },
       {
@@ -4140,6 +6382,64 @@ export const seasons = [
             {
               "name": "Julius Böhmer",
               "number": "18"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
             }
           ]
         }
@@ -4236,6 +6536,52 @@ export const seasons = [
               "number": "21"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            }
+          ]
         }
       },
       {
@@ -4297,6 +6643,56 @@ export const seasons = [
             {
               "name": "Jonte Repke",
               "number": "13"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
             }
           ]
         }
@@ -4364,6 +6760,64 @@ export const seasons = [
             {
               "name": "Julius Böhmer",
               "number": "18"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "23"
+            },
+            {
+              "name": "k.A.",
+              "number": "25"
+            },
+            {
+              "name": "k.A.",
+              "number": "28"
+            },
+            {
+              "name": "k.A.",
+              "number": "29"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "24"
+            },
+            {
+              "name": "k.A.",
+              "number": "26"
+            },
+            {
+              "name": "k.A.",
+              "number": "27"
             }
           ]
         }
@@ -4458,6 +6912,52 @@ export const seasons = [
             {
               "name": "Cenk Obarowski",
               "number": "21"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Hemen Moslim Ali",
+              "number": "8"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
             }
           ]
         }
@@ -4565,6 +7065,60 @@ export const seasons = [
               "number": "17"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "27"
+            }
+          ]
         }
       },
       {
@@ -4651,6 +7205,56 @@ export const seasons = [
             {
               "name": "Julius Böhmer",
               "number": "18"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "Erick Valerio de la Cruz",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
             }
           ]
         }
@@ -4791,6 +7395,60 @@ export const seasons = [
               "number": "12"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
+            }
+          ]
         }
       },
       {
@@ -4866,6 +7524,56 @@ export const seasons = [
               "number": "21"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            }
+          ]
         }
       },
       {
@@ -4909,6 +7617,47 @@ export const seasons = [
             {
               "name": "Noah Eilers",
               "number": "9"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Linus Menken",
+              "number": "24"
+            },
+            {
+              "name": "Amitoj Singh",
+              "number": "26"
+            },
+            {
+              "name": "Raiunika Lemdche Johary",
+              "number": "28"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            },
+            {
+              "name": "Luis Kahmann",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "Lukas Felix werner",
+              "number": "13"
+            },
+            {
+              "name": "Cristiano de Almeida Nobre",
+              "number": "14"
+            },
+            {
+              "name": "Leo Luca Prazmowski",
+              "number": "16"
             }
           ],
           "subs": []
@@ -4958,6 +7707,47 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -5001,6 +7791,47 @@ export const seasons = [
             {
               "name": "Emil Bick",
               "number": "4"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "21"
             }
           ],
           "subs": []
@@ -5085,6 +7916,68 @@ export const seasons = [
               "number": "5"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Sulaf Hossein",
+              "number": "1"
+            },
+            {
+              "name": "Ahmad lsmail",
+              "number": "3"
+            },
+            {
+              "name": "Mhd Bayan Shaaban",
+              "number": "6"
+            },
+            {
+              "name": "Rune Alexander Jendroschek",
+              "number": "8"
+            },
+            {
+              "name": "Alen Kays Süsel",
+              "number": "9"
+            },
+            {
+              "name": "Mika Decker",
+              "number": "10"
+            },
+            {
+              "name": "Alend Hossein",
+              "number": "11"
+            },
+            {
+              "name": "Lucas Zimmer",
+              "number": "13"
+            },
+            {
+              "name": "Jeffrey Shola",
+              "number": "16"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Dyar Ramo",
+              "number": "2"
+            },
+            {
+              "name": "Jonas Franz",
+              "number": "4"
+            },
+            {
+              "name": "Umeyr Berat Sari",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "Hakiy Sliman",
+              "number": "17"
+            }
+          ]
         }
       },
       {
@@ -5134,6 +8027,10 @@ export const seasons = [
               "number": "11"
             }
           ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [],
           "subs": []
         }
       },
@@ -5185,6 +8082,47 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Kjell Ole Beckmann",
+              "number": "8"
+            },
+            {
+              "name": "Jonas Jonte Biedermann",
+              "number": "9"
+            },
+            {
+              "name": "Johan Paul Janshen",
+              "number": "10"
+            },
+            {
+              "name": "wilko wätjen",
+              "number": "19"
+            },
+            {
+              "name": "Ben Murken",
+              "number": "18"
+            },
+            {
+              "name": "Hessam Segerati",
+              "number": "2"
+            },
+            {
+              "name": "Elias Zimmer",
+              "number": "4"
+            },
+            {
+              "name": "Maximilian Dippe",
+              "number": "5"
+            },
+            {
+              "name": "Michael Erpel",
+              "number": "7"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -5228,6 +8166,39 @@ export const seasons = [
             {
               "name": "Jonte Hufe",
               "number": "11"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "20"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
             }
           ],
           "subs": []
@@ -5277,6 +8248,47 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "20"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -5320,6 +8332,43 @@ export const seasons = [
             {
               "name": "Jonas Plaßmeier",
               "number": "6"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Hemen Moslim Ali",
+              "number": "8"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
             }
           ],
           "subs": []
@@ -5377,6 +8426,39 @@ export const seasons = [
             }
           ],
           "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "Armen Karam ldo",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Max Stolz",
+              "number": "10"
+            }
+          ],
+          "subs": []
         }
       },
       {
@@ -5428,6 +8510,43 @@ export const seasons = [
             {
               "name": "Julius Böhmer",
               "number": "18"
+            }
+          ],
+          "subs": []
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
             }
           ],
           "subs": []
@@ -5503,6 +8622,60 @@ export const seasons = [
             {
               "name": "Jannis Pascal Köller",
               "number": "8"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
             }
           ]
         }
@@ -5607,6 +8780,56 @@ export const seasons = [
               "number": "13"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "28"
+            },
+            {
+              "name": "k.A.",
+              "number": "29"
+            },
+            {
+              "name": "k.A.",
+              "number": "34"
+            },
+            {
+              "name": "k.A.",
+              "number": "35"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "26"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "21"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            }
+          ]
         }
       },
       {
@@ -5676,6 +8899,64 @@ export const seasons = [
             {
               "name": "Klaas Lenz",
               "number": "15"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "David Janke",
+              "number": "21"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            },
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Hemen Moslim Ali",
+              "number": "8"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
             }
           ]
         }
@@ -5779,6 +9060,68 @@ export const seasons = [
               "number": "5"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            }
+          ]
         }
       },
       {
@@ -5850,6 +9193,68 @@ export const seasons = [
               "number": "12"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "19"
+            },
+            {
+              "name": "Taylor-Damian Stroech",
+              "number": "20"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "Lenn Elia Tiemann",
+              "number": "21"
+            }
+          ]
         }
       },
       {
@@ -5919,6 +9324,52 @@ export const seasons = [
             {
               "name": "Leonard Sohn",
               "number": "14"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "Armen Karam ldo",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "Max Stolz",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "23"
+            },
+            {
+              "name": "k.A.",
+              "number": "24"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "20"
             }
           ]
         }
@@ -6029,6 +9480,68 @@ export const seasons = [
               "number": "17"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "Ben Steen",
+              "number": "19"
+            },
+            {
+              "name": "Toni Johannes Deppe",
+              "number": "20"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "15"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Tobias Ostersehlt",
+              "number": "2"
+            },
+            {
+              "name": "Bent Asmann",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "Nico Steen",
+              "number": "16"
+            }
+          ]
         }
       },
       {
@@ -6098,6 +9611,64 @@ export const seasons = [
             {
               "name": "Taha Zeitoun",
               "number": "17"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "Robert Hottmann",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
             }
           ]
         }
@@ -6175,6 +9746,64 @@ export const seasons = [
               "number": "17"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "Mateo Cayo Nowak",
+              "number": "30"
+            },
+            {
+              "name": "Matthias Benjamin wenzel",
+              "number": "3"
+            },
+            {
+              "name": "Melvin Döscher",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "Saman Saeed Ahmed Ajjo",
+              "number": "10"
+            },
+            {
+              "name": "Gabriel Marten Speichert",
+              "number": "11"
+            },
+            {
+              "name": "Tim Hermann Lütten",
+              "number": "19"
+            },
+            {
+              "name": "David Janke",
+              "number": "21"
+            },
+            {
+              "name": "k.A.",
+              "number": "33"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Bastian Stolze",
+              "number": "2"
+            },
+            {
+              "name": "Hemen Moslim Ali",
+              "number": "8"
+            },
+            {
+              "name": "Anton Guzielski",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "22"
+            }
+          ]
         }
       },
       {
@@ -6240,6 +9869,60 @@ export const seasons = [
             {
               "name": "Jonah Nordmann",
               "number": "22"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "Robert Hottmann",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "Halis Malik Emin",
+              "number": "17"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
             }
           ]
         }
@@ -6357,6 +10040,64 @@ export const seasons = [
               "number": "5"
             }
           ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "10"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "3"
+            },
+            {
+              "name": "k.A.",
+              "number": "8"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "k.A.",
+              "number": "13"
+            }
+          ]
         }
       },
       {
@@ -6418,6 +10159,60 @@ export const seasons = [
             {
               "name": "Taha Zeitoun",
               "number": "17"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "20"
+            },
+            {
+              "name": "k.A.",
+              "number": "23"
+            },
+            {
+              "name": "k.A.",
+              "number": "24"
+            },
+            {
+              "name": "k.A.",
+              "number": "27"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "Armen Karam ldo",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            },
+            {
+              "name": "Max Stolz",
+              "number": "10"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
             }
           ]
         }
@@ -6489,6 +10284,64 @@ export const seasons = [
             {
               "name": "Taha Zeitoun",
               "number": "17"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "k.A.",
+              "number": "20"
+            },
+            {
+              "name": "k.A.",
+              "number": "23"
+            },
+            {
+              "name": "k.A.",
+              "number": "24"
+            },
+            {
+              "name": "k.A.",
+              "number": "11"
+            },
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "k.A.",
+              "number": "4"
+            },
+            {
+              "name": "k.A.",
+              "number": "7"
+            },
+            {
+              "name": "k.A.",
+              "number": "9"
+            }
+          ],
+          "subs": [
+            {
+              "name": "k.A.",
+              "number": "6"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "k.A.",
+              "number": "16"
+            },
+            {
+              "name": "k.A.",
+              "number": "27"
             }
           ]
         }
@@ -6582,6 +10435,56 @@ export const seasons = [
             {
               "name": "Klaas Lenz",
               "number": "15"
+            }
+          ]
+        },
+        "opponentLineup": {
+          "start": [
+            {
+              "name": "k.A.",
+              "number": "1"
+            },
+            {
+              "name": "Tobias Ostersehlt",
+              "number": "2"
+            },
+            {
+              "name": "k.A.",
+              "number": "12"
+            },
+            {
+              "name": "k.A.",
+              "number": "14"
+            },
+            {
+              "name": "Ben Kükelhahn",
+              "number": "15"
+            },
+            {
+              "name": "k.A.",
+              "number": "17"
+            },
+            {
+              "name": "k.A.",
+              "number": "18"
+            },
+            {
+              "name": "Toni Johannes Deppe",
+              "number": "20"
+            },
+            {
+              "name": "Jano Lam",
+              "number": "21"
+            }
+          ],
+          "subs": [
+            {
+              "name": "Marek Schaub",
+              "number": "5"
+            },
+            {
+              "name": "k.A.",
+              "number": "6"
             }
           ]
         }
@@ -7286,8 +11189,7 @@ export const seasons = [
         "teamId": "01HFCLQPSS000000VV0AG811VTCV2DMO"
       }
     ]
-  }
-,
+  },
   {
     "id": "2022-23",
     "label": "2022/23",
@@ -7606,8 +11508,7 @@ export const seasons = [
         "teamId": "0206A2IFPS000000VS548984VV30KF68"
       }
     ]
-  }
-,
+  },
   {
     "id": "2021-22",
     "label": "2021/22",

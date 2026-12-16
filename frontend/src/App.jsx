@@ -4,6 +4,7 @@ import Hero from './components/Hero.jsx'
 import SeasonTabs from './components/SeasonTabs.jsx'
 import SeasonSummary, { SeasonHeading } from './components/SeasonSummary.jsx'
 import MatchList from './components/MatchList.jsx'
+import PlayerModal from './components/PlayerModal.jsx'
 import OpponentStats from './components/OpponentStats.jsx'
 import GoalStats from './components/GoalStats.jsx'
 import HistoryTimeline from './components/HistoryTimeline.jsx'
@@ -33,6 +34,7 @@ export default function App() {
   const [activeSeasonId, setActiveSeasonId] = useState(seasons[0].id)
   const [selectedMatch, setSelectedMatch] = useState(null)
   const [selectedMatchSeason, setSelectedMatchSeason] = useState(null)
+  const [selectedPlayer, setSelectedPlayer] = useState(null)
   const [tables, setTables] = useState({})
   const [matchTables, setMatchTables] = useState({})
 
@@ -281,11 +283,17 @@ export default function App() {
               </p>
               <div className="squad-grid">
                 {squadPlayers().map((player) => (
-                  <div className="squad-card" key={player.name}>
+                  <button
+                    type="button"
+                    className="squad-card"
+                    key={player.name}
+                    onClick={() => setSelectedPlayer(player)}
+                    aria-label={`Profil von ${player.name} anzeigen`}
+                  >
                     <PlayerAvatar name={player.name} className="player-avatar--lg" />
                     <span className="squad-number">Nr. {player.number}</span>
                     <strong>{player.name}</strong>
-                  </div>
+                  </button>
                 ))}
               </div>
             </div>
@@ -295,6 +303,14 @@ export default function App() {
       </main>
 
       <Footer />
+
+      {selectedPlayer && (
+        <PlayerModal
+          player={selectedPlayer}
+          seasons={seasons}
+          onClose={() => setSelectedPlayer(null)}
+        />
+      )}
 
       {selectedMatch && (
         <MatchModal

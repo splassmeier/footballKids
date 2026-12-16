@@ -1979,8 +1979,38 @@ button.opponent-match.result-loss:hover { border-left-color: var(--loss); }
 .player-avatar--lg.player-avatar--placeholder { font-size: 1.5rem; border-radius: 14px; }
 .timeline-body .player-avatar { align-self: center; }
 .scorer-list .player-avatar { width: 32px; height: 32px; }
+.opp-match-row { display: flex; align-items: stretch; gap: 10px; }
+.opp-match-row .opponent-match { flex: 1; min-width: 0; }
+.opp-match-check { display: flex; align-items: center; justify-content: center; padding: 0 2px; cursor: pointer; flex: 0 0 auto; }
+.opp-match-check input { width: 20px; height: 20px; accent-color: var(--blue-700); cursor: pointer; }
+.cmp-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.cmp-toolbar > span { font-size: 0.82rem; color: var(--muted); }
+.cmp-compare-btn { display: inline-flex; align-items: center; gap: 7px; background: var(--blue-700); color: #fff; border: 0; border-radius: 999px; padding: 9px 16px; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+.cmp-compare-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.cmp-compare-btn:not(:disabled):hover { background: var(--blue-900); }
+.cmp-back-btn { display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; color: var(--blue-700); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; padding: 0; margin-bottom: 10px; }
+.cmp-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 0 0 14px; }
+.cmp-diff-swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: #fff3cd; border: 1px solid #ead9a0; vertical-align: middle; }
+.cmp-scroll { overflow-x: auto; }
+.cmp-table { border-collapse: collapse; width: 100%; font-size: 0.86rem; }
+.cmp-table th, .cmp-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+.cmp-table thead th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 800; }
+.cmp-table thead th small { display: block; text-transform: none; letter-spacing: 0; font-weight: 700; color: var(--ink); margin-top: 2px; }
+.cmp-table tr.is-diff td { background: #fff6db; }
+.cmp-player { font-weight: 700; color: var(--ink); min-width: 150px; }
+.cmp-chip { display: inline-block; min-width: 28px; text-align: center; padding: 2px 8px; border-radius: 999px; font-weight: 800; font-size: 0.8rem; }
+.cmp-chip.start { background: var(--blue-700); color: #fff; }
+.cmp-chip.subs { border: 1.5px solid #7aa7e8; color: var(--blue-700); background: var(--blue-50); }
+.cmp-absent { color: var(--muted); }
 .squad-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-bottom: 8px; }
-.squad-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px 12px 16px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; box-shadow: var(--shadow-sm); }
+.squad-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px 12px 16px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; box-shadow: var(--shadow-sm); font: inherit; cursor: pointer; transition: transform 0.16s ease, border-color 0.16s ease; }
+.squad-card:hover { transform: translateY(-2px); border-color: #c9d8f0; }
+.player-modal-head { display: flex; align-items: center; gap: 16px; padding-right: 50px; margin-bottom: 20px; }
+.player-modal-head h2 { margin: 2px 0 0; }
+.player-stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 14px; }
+.player-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.player-facts li { background: var(--blue-50); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 0.9rem; line-height: 1.5; color: var(--ink); }
+.player-best-game { margin: 6px 0 0; }
 .squad-number { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue-600); }
 .squad-card strong { font-size: 0.9rem; color: var(--ink); }
 @media (max-width: 560px) {

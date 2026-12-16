@@ -216,6 +216,41 @@ export default function MatchModal({ match, season, tables = {}, matchTables = {
               </section>
             )}
 
+            {match.opponentLineup && (
+              <section className="modal-section">
+                <h3>
+                  <Users size={18} /> Aufstellung Gegner: {match.opponent}
+                </h3>
+                <div className="lineup">
+                  <div>
+                    <span className="lineup-label">Startelf</span>
+                    <ul className="lineup-list">
+                      {match.opponentLineup.start.map((player, index) => (
+                        <li key={`${player.name}-${index}`}>
+                          <PlayerAvatar name={player.name} />
+                          {player.number ? `${player.number} - ${player.name}` : player.name}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  {match.opponentLineup.subs?.length > 0 && (
+                    <div>
+                      <span className="lineup-label">Ersatzbank</span>
+                      <ul className="lineup-list subs">
+                        {match.opponentLineup.subs.map((player, index) => (
+                          <li key={`${player.name}-${index}`}>
+                            <PlayerAvatar name={player.name} />
+                            <span className="player-index">↳</span>
+                            {player.number ? `${player.number} - ${player.name}` : player.name}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              </section>
+            )}
+
             {match.report &&
               !hasArticle &&
               (match.report.url ? (
