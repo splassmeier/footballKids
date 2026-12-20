@@ -1,7 +1,7 @@
-import { Heart, MapPin } from 'lucide-react'
+import { Heart, LogOut, MapPin } from 'lucide-react'
 import { club } from '../data/team.js'
 
-export default function Footer() {
+export default function Footer({ onLogout }) {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
@@ -19,6 +19,11 @@ export default function Footer() {
 
         <p className="footer-love">
           Mit <Heart size={14} /> für die Mannschaft · Ergebnisse ohne Gewähr
+          {onLogout && (
+            <button type="button" className="footer-logout" onClick={onLogout}>
+              <LogOut size={13} /> Abmelden
+            </button>
+          )}
         </p>
       </div>
     </footer>

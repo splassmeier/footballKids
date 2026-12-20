@@ -11,6 +11,7 @@ import HistoryTimeline from './components/HistoryTimeline.jsx'
 import HonorsTimeline from './components/HonorsTimeline.jsx'
 import MatchModal from './components/MatchModal.jsx'
 import Footer from './components/Footer.jsx'
+import LoginPage from './components/LoginPage.jsx'
 import PlayerAvatar from './components/PlayerAvatar.jsx'
 import { club, seasons } from './data/team.js'
 import { squadPlayers } from './data/players.js'
@@ -31,6 +32,7 @@ const HASH_TO_TAB = {
 }
 
 export default function App() {
+  const [authenticated, setAuthenticated] = useState(() => sessionStorage.getItem('tsv-auth') === 'ok')
   const [activeSeasonId, setActiveSeasonId] = useState(seasons[0].id)
   const [selectedMatch, setSelectedMatch] = useState(null)
   const [selectedMatchSeason, setSelectedMatchSeason] = useState(null)
@@ -62,6 +64,7 @@ export default function App() {
   }
 
   useEffect(() => {
+    if (!authenticated) return
     fetch(`${import.meta.env.BASE_URL}tables.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (data?.tables) setTables(data.tables) })
@@ -70,7 +73,23 @@ export default function App() {
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (data?.matches) setMatchTables(data.matches) })
       .catch(() => {})
-  }, [])
+  }, [authenticated])
+
+  const login = () => {
+    sessionStorage.setItem('tsv-auth', 'ok')
+    setAuthenticated(true)
+  }
+
+  const logout = () => {
+    sessionStorage.removeItem('tsv-auth')
+    setAuthenticated(false)
+    setTables({})
+    setMatchTables({})
+  }
+
+  if (!authenticated) {
+    return <LoginPage onLogin={login} />
+  }
 
   const activeSeason = seasons.find((season) => season.id === activeSeasonId) ?? seasons[0]
 
@@ -302,7 +321,7 @@ export default function App() {
 
       </main>
 
-      <Footer />
+      <Footer onLogout={logout} />
 
       {selectedPlayer && (
         <PlayerModal
