@@ -214,7 +214,7 @@ export default function App() {
                 <span className="section-kicker">Historie</span>
                 <h2>Unser Team in der Vereinszeitung</h2>
                 <p>
-                  Von der U8 bis zur U14: Was die TSV Aktuell über unseren Jahrgang 2012/2013
+                  Von der U10 bis zur U15: Was die TSV Aktuell über unseren Jahrgang 2012/2013
                   berichtet hat — mit Artikeln von Jan Horstmann und Birger Hufe. Der
                   Button „Volltext lesen“ öffnet den kompletten Artikel.
                 </p>
@@ -229,7 +229,7 @@ export default function App() {
                 <span className="section-kicker">Titel &amp; Erfolge</span>
                 <h2>Meistertitel und Vizemeistertitel</h2>
                 <p>
-                  Von der U8 bis zur U15: Alle Titel, Vizetitel und weiteren Erfolge
+                  Von der U10 bis zur U15: Alle Titel, Vizetitel und weiteren Erfolge
                   unseres Jahrgangs in chronologischer Reihenfolge — vom ersten
                   Staffelsieg bis zur Landesliga-Vizemeisterschaft.
                 </p>

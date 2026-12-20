@@ -30,7 +30,7 @@ const TAB_COPY = {
         <span>in der Vereinszeitung</span>
       </>
     ),
-    text: 'Von der U8 bis zur U14: Was die TSV Aktuell über unseren Jahrgang berichtet hat — mit Artikeln von Jan Horstmann und Birger Hufe.',
+    text: 'Von der U10 bis zur U15: Was die TSV Aktuell über unseren Jahrgang berichtet hat — mit Artikeln von Jan Horstmann und Birger Hufe.',
   },
   titel: {
     eyebrow: 'Titel & Erfolge',
