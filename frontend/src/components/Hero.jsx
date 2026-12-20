@@ -7,7 +7,7 @@ const TAB_COPY = {
     title: (
       <>
         Unsere Reise
-        <span>U12 → U15</span>
+        <span>U10 → U15</span>
       </>
     ),
     text: 'Sechs Jahre, eine Mannschaft. Alle Spiele, Ergebnisse und Geschichten des Jahrgangs 2012/2013 – von der Kreisliga bis in die Landesliga.',
