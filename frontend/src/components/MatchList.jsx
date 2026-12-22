@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react'
-import { CalendarX2, Trophy } from 'lucide-react'
+import { CalendarX2, EyeOff, Trophy } from 'lucide-react'
 import MatchCard from './MatchCard.jsx'
 import ScorerStats from './ScorerStats.jsx'
 import StandingsTable from './StandingsTable.jsx'
 import OpponentMatchesModal from './OpponentMatchesModal.jsx'
 import { CollapsibleSection } from './SeasonSummary.jsx'
-import { canonicalOpponent, computeScorerStats, computeStats, isPlayed } from '../utils.js'
+import { canonicalOpponent, computeScorerStats, computeStats, isPlayed, resultOf } from '../utils.js'
 
 function teamTokens(name) {
   return String(name || '')
@@ -41,7 +41,13 @@ function tabMeta(match) {
   }
 }
 
-export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herbst', onHalfChange }) {
+function isDannenbergLoss(match) {
+  if (!isPlayed(match)) return false
+  if (canonicalOpponent(match.opponent) !== 'TSV Dannenberg') return false
+  return resultOf(match) === 'win'
+}
+
+export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herbst', onHalfChange, hideLosses = false, onToggleHideLosses, hideDannenbergLosses = false, onToggleHideDannenbergLosses }) {
   const [activeTab, setActiveTab] = useState('all')
   const [hallenTeam, setHallenTeam] = useState('all')
   const [tableOpen, setTableOpen] = useState(false)
@@ -55,6 +61,17 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
       ),
     [season, halfTab, halfCutoff],
   )
+  const visibleMatches = useMemo(
+    () =>
+      halfMatches.filter((m) => {
+        if (hideLosses && resultOf(m) === 'loss') return false
+        if (hideDannenbergLosses && isDannenbergLoss(m)) return false
+        return true
+      }),
+    [halfMatches, hideLosses, hideDannenbergLosses],
+  )
+  const hiddenLossesCount = halfMatches.filter((m) => resultOf(m) === 'loss').length
+  const hiddenDannenbergCount = halfMatches.filter(isDannenbergLoss).length
   const halfCounts = useMemo(
     () => ({
       herbst: season.matches.filter((m) => m.date < halfCutoff).length,
@@ -63,7 +80,7 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
     [season, halfCutoff],
   )
 
-  const hallenMatches = halfMatches.filter((match) => match.competitionType === 'halle')
+  const hallenMatches = visibleMatches.filter((match) => match.competitionType === 'halle')
   const hasU15HallenTeams = hallenMatches.some(
     (match) => match.id.startsWith('u15i-') || match.id.startsWith('u15ii-'),
   )
@@ -72,7 +89,7 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
   const tabs = useMemo(() => {
     const leagues = new Map()
     const others = new Map()
-    for (const match of halfMatches) {
+    for (const match of visibleMatches) {
       const meta = tabMeta(match)
       if (meta.kind === 'liga') {
         if (!leagues.has(meta.key)) {
@@ -88,19 +105,19 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
       }
     }
     return [
-      { key: 'all', label: 'Alle', count: halfMatches.length },
+      { key: 'all', label: 'Alle', count: visibleMatches.length },
       ...[...leagues.values()].sort((a, b) => a.first.localeCompare(b.first)),
       ...[...others.values()].sort((a, b) => a.order - b.order),
       {
         key: 'scorers',
         label: 'Torschützen',
-        count: computeScorerStats(halfMatches).tsv.filter((s) => s.goals > 0).length,
+        count: computeScorerStats(visibleMatches).tsv.filter((s) => s.goals > 0).length,
       },
     ]
-  }, [halfMatches])
+  }, [visibleMatches])
 
   const matches = useMemo(() => {
-    return halfMatches
+    return visibleMatches
       .filter((match) => {
         if (activeTab !== 'all' && tabMeta(match).key !== activeTab) return false
         if (activeTab === 'halle' && hallenTeam === 'u15i') return match.id.startsWith('u15i-')
@@ -108,7 +125,7 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
         return true
       })
       .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))
-  }, [halfMatches, activeTab, hallenTeam])
+  }, [visibleMatches, activeTab, hallenTeam])
 
   const leagueComps = [...new Set(season.matches.filter((m) => m.competitionType === 'liga' && m.gf != null).map((m) => m.competition))]
   const availableTables = leagueComps
@@ -181,6 +198,32 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
         ))}
       </div>
 
+      <button
+        type="button"
+        className={`christian-button ${hideLosses ? 'is-active' : ''}`}
+        aria-pressed={hideLosses}
+        onClick={() => onToggleHideLosses?.()}
+        title={hideLosses ? 'Verlorene Spiele werden verborgen' : 'Verlorene Spiele anzeigen'}
+      >
+        <EyeOff size={16} />
+        Christian Button
+        {hiddenLossesCount > 0 && <span className="christian-count">· {hiddenLossesCount}× verborgen</span>}
+      </button>
+
+      <div className="match-filter-buttons">
+        <button
+          type="button"
+          className={`dannenberg-button ${hideDannenbergLosses ? 'is-active' : ''}`}
+          aria-pressed={hideDannenbergLosses}
+          onClick={() => onToggleHideDannenbergLosses?.()}
+          title={hideDannenbergLosses ? 'Spiele, in denen Dannenberg verloren hat, werden verborgen' : 'Spiele, in denen Dannenberg verloren hat, anzeigen'}
+        >
+          <EyeOff size={16} />
+          Dannenberg Button
+          {hiddenDannenbergCount > 0 && <span className="christian-count">· {hiddenDannenbergCount}× verborgen</span>}
+        </button>
+      </div>
+
       <div className="match-tabs match-filter-pills" role="tablist" aria-label="Wettbewerbe auswählen">
         {tabs.map((tab) => (
           <button
@@ -248,7 +291,7 @@ export default function MatchList({ season, onOpen, tables = {}, halfTab = 'herb
 
       {activeTab === 'scorers' ? (
         <div className="scorer-tab-wrap">
-          <ScorerStats matches={halfMatches} />
+          <ScorerStats matches={visibleMatches} />
         </div>
       ) : matches.length === 0 ? (
         <div className="empty-state compact">

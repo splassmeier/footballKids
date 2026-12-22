@@ -1072,6 +1072,74 @@ button {
   color: var(--blue-700);
 }
 
+.christian-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 16px;
+  padding: 9px 16px;
+  border: 1.5px solid #c9d8f0;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--blue-900);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.christian-button:hover {
+  background: var(--blue-50);
+  border-color: var(--blue-500);
+}
+
+.christian-button.is-active {
+  background: var(--blue-900);
+  border-color: var(--blue-900);
+  color: #fff;
+}
+
+.match-filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.dannenberg-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border: 1.5px solid #7a2e2e;
+  border-radius: 999px;
+  background: var(--white);
+  color: #7a2e2e;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.dannenberg-button:hover {
+  background: #fdf3f3;
+  border-color: var(--loss);
+}
+
+.dannenberg-button.is-active {
+  background: #a93226;
+  border-color: #a93226;
+  color: #fff;
+}
+
+.christian-count {
+  font-weight: 700;
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
 /* ---------- Login ---------- */
 .login-page {
   min-height: 100vh;

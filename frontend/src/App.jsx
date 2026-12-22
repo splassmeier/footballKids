@@ -14,6 +14,8 @@ import Footer from './components/Footer.jsx'
 import LoginPage from './components/LoginPage.jsx'
 import PlayerAvatar from './components/PlayerAvatar.jsx'
 import { club, seasons } from './data/team.js'
+import tablesData from './data/tables.js'
+import matchTablesData from './data/match-tables.js'
 import { squadPlayers } from './data/players.js'
 import { historyEntries } from './data/history.js'
 import { honorEntries } from './data/titles.js'
@@ -43,6 +45,8 @@ export default function App() {
   const [mainTab, setMainTab] = useState('saisonspiele')
   const [statsTab, setStatsTab] = useState('spiel')
   const [halfTab, setHalfTab] = useState('herbst')
+  const [hideLosses, setHideLosses] = useState(false)
+  const [hideDannenbergLosses, setHideDannenbergLosses] = useState(false)
 
   useEffect(() => {
     const syncFromHash = () => {
@@ -65,14 +69,8 @@ export default function App() {
 
   useEffect(() => {
     if (!authenticated) return
-    fetch(`${import.meta.env.BASE_URL}tables.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => { if (data?.tables) setTables(data.tables) })
-      .catch(() => {})
-    fetch(`${import.meta.env.BASE_URL}match-tables.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => { if (data?.matches) setMatchTables(data.matches) })
-      .catch(() => {})
+    setTables(tablesData?.tables ?? {})
+    setMatchTables(matchTablesData?.matches ?? {})
   }, [authenticated])
 
   const login = () => {
@@ -146,6 +144,10 @@ export default function App() {
                 tables={tables}
                 halfTab={halfTab}
                 onHalfChange={setHalfTab}
+                hideLosses={hideLosses}
+                onToggleHideLosses={() => setHideLosses((v) => !v)}
+                hideDannenbergLosses={hideDannenbergLosses}
+                onToggleHideDannenbergLosses={() => setHideDannenbergLosses((v) => !v)}
                 onOpen={(match) => openMatch(match, activeSeason)}
               />
 
